@@ -49782,6 +49782,17 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/reportingmcpserver-1.261119.1033.tgz
     version: 1.261119.1033
+  resourcetracking:
+  - apiVersion: v2
+    appVersion: 1.261124.1014
+    created: "2026-11-30T11:52:04.711153816Z"
+    description: Generic Chart
+    digest: 18e8df51371755c579a3ff9e0693ab0eda4426e2ae6cda8e1d2fa49c4791b457
+    name: resourcetracking
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/resourcetracking-1.261124.1014.tgz
+    version: 1.261124.1014
   routerapi:
   - apiVersion: v2
     appVersion: 1.261123.0724
@@ -51883,4 +51894,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-11-30T06:56:36.332436883Z"
+generated: "2026-11-30T11:52:04.709943065Z"
