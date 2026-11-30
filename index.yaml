@@ -50374,6 +50374,16 @@ entries:
     version: 1.260717.0908
   servicenowcreds:
   - apiVersion: v2
+    appVersion: 1.261126.0822
+    created: "2026-11-30T06:54:38.091025209Z"
+    description: Generic Chart
+    digest: c215b2987f4b049b09d8a5f0c2d39f6eddfc88d01dcb4ec4dde723c72b9ef606
+    name: servicenowcreds
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/servicenowcreds-1.261126.0822.tgz
+    version: 1.261126.0822
+  - apiVersion: v2
     appVersion: 1.261111.0738
     created: "2026-11-11T08:11:33.330367Z"
     description: Generic Chart
@@ -51863,4 +51873,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-11-26T07:21:24.277061584Z"
+generated: "2026-11-30T06:54:38.090147049Z"
