@@ -2377,6 +2377,16 @@ entries:
     version: 1.250522.1334
   homepage:
   - apiVersion: v2
+    appVersion: 1.261125.0956
+    created: "2026-12-01T12:28:56.93795391Z"
+    description: Generic Chart
+    digest: 335466291a5547181954a83cb929fc2e80112b06a8f8a9ca8eccd41f922b07cf
+    name: homepage
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/homepage-1.261125.0956.tgz
+    version: 1.261125.0956
+  - apiVersion: v2
     appVersion: 1.261110.0942
     created: "2026-11-14T00:36:57.1083123Z"
     description: Generic Chart
@@ -51915,4 +51925,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-11-30T13:51:57.447072251Z"
+generated: "2026-12-01T12:28:56.937181954Z"
