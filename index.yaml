@@ -50385,6 +50385,16 @@ entries:
     version: 1.260311.1309
   servicenowconnectoretl:
   - apiVersion: v2
+    appVersion: 1.261201.1145
+    created: "2026-12-01T12:37:51.482366156Z"
+    description: Generic Chart
+    digest: f18f3edbd0fb655dc05ad13508ea54722cc622f6bc1489a252620c01dbac2c44
+    name: servicenowconnectoretl
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/servicenowconnectoretl-1.261201.1145.tgz
+    version: 1.261201.1145
+  - apiVersion: v2
     appVersion: 1.261125.0726
     created: "2026-11-30T06:56:36.333321714Z"
     description: Generic Chart
@@ -51925,4 +51935,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-12-01T12:28:56.937181954Z"
+generated: "2026-12-01T12:37:51.481491868Z"
