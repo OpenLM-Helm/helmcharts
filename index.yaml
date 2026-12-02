@@ -49101,6 +49101,16 @@ entries:
     version: 1.260805.1122
   processmanager:
   - apiVersion: v2
+    appVersion: 1.261201.1345
+    created: "2026-12-02T16:13:46.982542565Z"
+    description: Generic Chart
+    digest: ad7c868e4310aaba57b49e416f09761d20c6a08fe9e42e97cdd15454fa554a9b
+    name: processmanager
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/processmanager-1.261201.1345.tgz
+    version: 1.261201.1345
+  - apiVersion: v2
     appVersion: 1.261111.1325
     created: "2026-11-13T20:54:54.32918481Z"
     description: Generic Chart
@@ -51965,4 +51975,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-12-02T13:12:15.396654129Z"
+generated: "2026-12-02T16:13:46.98165972Z"
