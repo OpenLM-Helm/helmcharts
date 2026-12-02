@@ -4023,6 +4023,16 @@ entries:
     version: 1.260304.1251
   navigationui:
   - apiVersion: v2
+    appVersion: 1.261130.1105
+    created: "2026-12-02T19:17:04.88099162Z"
+    description: Generic Chart
+    digest: 5dd879a62bee0f28d59d61b7c85751a1cc4f3b3bfccf9a600134c0c795fdfc57
+    name: navigationui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/navigationui-1.261130.1105.tgz
+    version: 1.261130.1105
+  - apiVersion: v2
     appVersion: 1.261105.1345
     created: "2026-11-13T20:48:22.1710926Z"
     description: Generic Chart
@@ -51985,4 +51995,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-12-02T16:41:10.726826935Z"
+generated: "2026-12-02T19:17:04.880234631Z"
