@@ -11,16 +11,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/admissionwebhook.tgz
     version: 1.261027.0836
-  - apiVersion: v2
-    appVersion: 1.261027.0836
-    created: "2026-12-03T09:21:26.278712401Z"
-    description: Generic Chart
-    digest: 52d7f5cec72d7f794eadf833ba08a77abeeeef431b18020582dec710b43bb858
-    name: admissionwebhook
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/admissionwebhook-1.261027.0836.tgz
-    version: 1.261027.0836
   agentactivitymanager:
   - apiVersion: v2
     appVersion: 1.261113.0938
@@ -42,16 +32,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/agentactivitymanager.tgz
     version: 1.261102.1137
-  - apiVersion: v2
-    appVersion: 1.261102.1137
-    created: "2026-12-03T09:21:26.279305308Z"
-    description: Generic Chart
-    digest: 1865ac8575a1118aede9b2575a8e61c7d420a392a67281a30787bd73e2352adb
-    name: agentactivitymanager
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/agentactivitymanager-1.261102.1137.tgz
-    version: 1.261102.1137
   agentshub:
   - apiVersion: v2
     appVersion: 1.261102.1139
@@ -62,16 +42,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/agentshub.tgz
-    version: 1.261102.1139
-  - apiVersion: v2
-    appVersion: 1.261102.1139
-    created: "2026-12-03T09:21:26.281362765Z"
-    description: Generic Chart
-    digest: 9b198708d542d8a37d219b1b2d88680008496921d293d7d19a31b8a73c82beb7
-    name: agentshub
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/agentshub-1.261102.1139.tgz
     version: 1.261102.1139
   - apiVersion: v2
     appVersion: 1.261016.1025
@@ -94,16 +64,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/agentshubui.tgz
     version: 1.261102.1139
-  - apiVersion: v2
-    appVersion: 1.261102.1139
-    created: "2026-12-03T09:21:26.282103962Z"
-    description: Generic Chart
-    digest: fc7dbe7fbf2b3665af732e6e481e8508f44996912c1d2b80fac15c3c888cb544
-    name: agentshubui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/agentshubui-1.261102.1139.tgz
-    version: 1.261102.1139
   alertsservice:
   - apiVersion: v2
     appVersion: 1.261102.1138
@@ -114,16 +74,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/alertsservice.tgz
-    version: 1.261102.1138
-  - apiVersion: v2
-    appVersion: 1.261102.1138
-    created: "2026-12-03T09:21:26.282947037Z"
-    description: Generic Chart
-    digest: 101040243fbcfc7969d34321fa24c46f33d76e609fee87b8c0feba310a96ab1c
-    name: alertsservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/alertsservice-1.261102.1138.tgz
     version: 1.261102.1138
   alertsserviceui:
   - apiVersion: v2
@@ -136,16 +86,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/alertsserviceui.tgz
     version: 1.261102.1138
-  - apiVersion: v2
-    appVersion: 1.261102.1138
-    created: "2026-12-03T09:21:26.283654881Z"
-    description: Generic Chart
-    digest: 5056814a6197b842eef51874f80a99998e942821356a19185c497f52414b61d1
-    name: alertsserviceui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/alertsserviceui-1.261102.1138.tgz
-    version: 1.261102.1138
   alldbupgradeapi:
   - apiVersion: v2
     appVersion: 1.261022.1313
@@ -156,16 +96,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/alldbupgradeapi.tgz
-    version: 1.261022.1313
-  - apiVersion: v2
-    appVersion: 1.261022.1313
-    created: "2026-12-03T09:21:26.284405555Z"
-    description: Generic Chart
-    digest: 036a1533d07d2d9dfdff3c19e75421201d056c61a471bbce22949ef73d138a20
-    name: alldbupgradeapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/alldbupgradeapi-1.261022.1313.tgz
     version: 1.261022.1313
   allocationservice:
   - apiVersion: v2
@@ -178,16 +108,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/allocationservice.tgz
     version: 1.261026.0810
-  - apiVersion: v2
-    appVersion: 1.261026.0810
-    created: "2026-12-03T09:21:26.285094732Z"
-    description: Generic Chart
-    digest: e9b84bc1cb938b1c4f034dc178491b1db5e0c155ae84e1551ff55a0f81d37d39
-    name: allocationservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/allocationservice-1.261026.0810.tgz
-    version: 1.261026.0810
   anonymization:
   - apiVersion: v2
     appVersion: 1.261025.1350
@@ -198,16 +118,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/anonymization.tgz
-    version: 1.261025.1350
-  - apiVersion: v2
-    appVersion: 1.261025.1350
-    created: "2026-12-03T09:21:26.285974357Z"
-    description: Generic Chart
-    digest: 52e7ba9ebc232e6a67ac6ef42074b5dfd5a390c33cd10ed52801ef6a8ca4fd39
-    name: anonymization
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/anonymization-1.261025.1350.tgz
     version: 1.261025.1350
   anonymizationui:
   - apiVersion: v2
@@ -220,16 +130,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/anonymizationui.tgz
     version: 1.261121.0230
-  - apiVersion: v2
-    appVersion: 1.261121.0230
-    created: "2026-12-03T09:21:26.286868312Z"
-    description: Generic Chart
-    digest: 0fff1aa860ea2578e99414767b4095de77d4223208d97ec295b9edbb9a1c1a2d
-    name: anonymizationui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/anonymizationui-1.261121.0230.tgz
-    version: 1.261121.0230
   auditservice:
   - apiVersion: v2
     appVersion: 1.261105.0952
@@ -240,16 +140,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/auditservice.tgz
-    version: 1.261105.0952
-  - apiVersion: v2
-    appVersion: 1.261105.0952
-    created: "2026-12-03T09:21:26.288685802Z"
-    description: Generic Chart
-    digest: 507b3398b7e4f3db4baa1726334312bc2a50b1a6c0d971c0f301234c8f732db2
-    name: auditservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/auditservice-1.261105.0952.tgz
     version: 1.261105.0952
   auditserviceui:
   - apiVersion: v2
@@ -262,16 +152,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/auditserviceui.tgz
     version: 1.261030.1116
-  - apiVersion: v2
-    appVersion: 1.261030.1116
-    created: "2026-12-03T09:21:26.289371073Z"
-    description: Generic Chart
-    digest: c24d50234239b2bbd556f9368e981dc010887df9d6777d0352b02460db6d5264
-    name: auditserviceui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/auditserviceui-1.261030.1116.tgz
-    version: 1.261030.1116
   brokerhub:
   - apiVersion: v2
     appVersion: 1.261124.1139
@@ -282,16 +162,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/brokerhub.tgz
-    version: 1.261124.1139
-  - apiVersion: v2
-    appVersion: 1.261124.1139
-    created: "2026-12-03T09:21:26.291381007Z"
-    description: Generic Chart
-    digest: 16b9020bb20adc6adb42fe663144626b888390bd6f08c9259c8b6e1e558cee55
-    name: brokerhub
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/brokerhub-1.261124.1139.tgz
     version: 1.261124.1139
   - apiVersion: v2
     appVersion: 1.261103.0649
@@ -324,16 +194,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/brokerhubconnector.tgz
     version: 1.261022.1312
-  - apiVersion: v2
-    appVersion: 1.261022.1312
-    created: "2026-12-03T09:21:26.291915437Z"
-    description: Generic Chart
-    digest: d17c3708ac792a0ac5de517e9e849c8f5c839f69b426f4e1abb162736b50bb91
-    name: brokerhubconnector
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/brokerhubconnector-1.261022.1312.tgz
-    version: 1.261022.1312
   brokerhubui:
   - apiVersion: v2
     appVersion: 1.261103.0649
@@ -354,16 +214,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/brokerhubui.tgz
-    version: 1.261028.0658
-  - apiVersion: v2
-    appVersion: 1.261028.0658
-    created: "2026-12-03T09:21:26.292517965Z"
-    description: Generic Chart
-    digest: 55836b8b5497fc9e7afeb439f872348ecc7a75d99f020a4ac3f2d23959785345
-    name: brokerhubui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/brokerhubui-1.261028.0658.tgz
     version: 1.261028.0658
   catalogenrichment:
   - apiVersion: v2
@@ -397,16 +247,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/cloudbroker.tgz
     version: 1.261027.1027
-  - apiVersion: v2
-    appVersion: 1.261027.1027
-    created: "2026-12-03T09:21:26.293772726Z"
-    description: Generic Chart
-    digest: bb170c9c5126519d5aad289b15f98fbd887afd3fe668e252f6b9534b0218e075
-    name: cloudbroker
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/cloudbroker-1.261027.1027.tgz
-    version: 1.261027.1027
   cloudbrokerui:
   - apiVersion: v2
     appVersion: 1.261103.0719
@@ -428,16 +268,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/cloudbrokerui.tgz
     version: 1.261027.1208
-  - apiVersion: v2
-    appVersion: 1.261027.1208
-    created: "2026-12-03T09:21:26.295115855Z"
-    description: Generic Chart
-    digest: 346a0ed8985d483f7ef97d3beec70713d3ebd9167da444eea80f76cfe6bfdeb1
-    name: cloudbrokerui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/cloudbrokerui-1.261027.1208.tgz
-    version: 1.261027.1208
   complianceservice:
   - apiVersion: v2
     appVersion: 1.261104.1233
@@ -448,16 +278,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/complianceservice.tgz
-    version: 1.261104.1233
-  - apiVersion: v2
-    appVersion: 1.261104.1233
-    created: "2026-12-03T09:21:26.296573554Z"
-    description: Generic Chart
-    digest: 0784ea8c3050a4d2f8a8305ae37b180a70852ed3ef72cfb71ebe3199babd8ba3
-    name: complianceservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/complianceservice-1.261104.1233.tgz
     version: 1.261104.1233
   complianceserviceui:
   - apiVersion: v2
@@ -481,16 +301,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/dashboardapi.tgz
     version: 1.261116.0718
-  - apiVersion: v2
-    appVersion: 1.261116.0718
-    created: "2026-12-03T09:21:26.297156597Z"
-    description: Generic Chart
-    digest: 9319280ac2f4f4bc401fad58eb35fa19a937e263b262c21c7432f3788410a6e5
-    name: dashboardapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/dashboardapi-1.261116.0718.tgz
-    version: 1.261116.0718
   dashboardui:
   - apiVersion: v2
     appVersion: 1.261123.1015
@@ -502,16 +312,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/dashboardui.tgz
     version: 1.261123.1015
-  - apiVersion: v2
-    appVersion: 1.261123.1015
-    created: "2026-12-03T09:21:26.299367068Z"
-    description: Generic Chart
-    digest: 09f1c1e5af92bd20f97533ffaa5f103e7f26816dd1ce062e5cb318e5eef72842
-    name: dashboardui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/dashboardui-1.261123.1015.tgz
-    version: 1.261123.1015
   dbconfigurationtoolui:
   - apiVersion: v2
     appVersion: 1.261103.0230
@@ -522,16 +322,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/dbconfigurationtoolui.tgz
-    version: 1.261103.0230
-  - apiVersion: v2
-    appVersion: 1.261103.0230
-    created: "2026-12-03T09:21:26.3009292Z"
-    description: Generic Chart
-    digest: a0061c842c62b1718a1802f9681a88a83a9dfaf5e49a41fb0025bf265910f909
-    name: dbconfigurationtoolui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/dbconfigurationtoolui-1.261103.0230.tgz
     version: 1.261103.0230
   - apiVersion: v2
     appVersion: 1.261015.1451
@@ -553,16 +343,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/denialservice.tgz
-    version: 1.261025.1438
-  - apiVersion: v2
-    appVersion: 1.261025.1438
-    created: "2026-12-03T09:21:26.301816422Z"
-    description: Generic Chart
-    digest: 3893e68ef82145b3cdfa53757615e3dc3afff9479f99e73ce81286fc7c6159a9
-    name: denialservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/denialservice-1.261025.1438.tgz
     version: 1.261025.1438
   denialsui:
   - apiVersion: v2
@@ -586,16 +366,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/disposabletokens.tgz
     version: 1.261022.1319
-  - apiVersion: v2
-    appVersion: 1.261022.1319
-    created: "2026-12-03T09:21:26.302391274Z"
-    description: Generic Chart
-    digest: c4641338bf2ba9e8611d29efb543bdee703b48e94bda58a073fd6f547d1b838a
-    name: disposabletokens
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/disposabletokens-1.261022.1319.tgz
-    version: 1.261022.1319
   donglemonitoring:
   - apiVersion: v2
     appVersion: 1.261102.1137
@@ -606,16 +376,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/donglemonitoring.tgz
-    version: 1.261102.1137
-  - apiVersion: v2
-    appVersion: 1.261102.1137
-    created: "2026-12-03T09:21:26.302991032Z"
-    description: Generic Chart
-    digest: f2cf8844ebb50467179bb21469ac7f5456f0134586f521ea169495a90815960a
-    name: donglemonitoring
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/donglemonitoring-1.261102.1137.tgz
     version: 1.261102.1137
   donglemonitoringui:
   - apiVersion: v2
@@ -628,16 +388,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/donglemonitoringui.tgz
     version: 1.261102.1137
-  - apiVersion: v2
-    appVersion: 1.261102.1137
-    created: "2026-12-03T09:21:26.303609587Z"
-    description: Generic Chart
-    digest: 982a29dfef3fdebdc437db52a6e42df9a5254a34b31ab91be1f5effa4d12c3d2
-    name: donglemonitoringui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/donglemonitoringui-1.261102.1137.tgz
-    version: 1.261102.1137
   dsconnector:
   - apiVersion: v2
     appVersion: 1.261112.1713
@@ -648,16 +398,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/dsconnector.tgz
-    version: 1.261112.1713
-  - apiVersion: v2
-    appVersion: 1.261112.1713
-    created: "2026-12-03T09:21:26.3047933Z"
-    description: Generic Chart
-    digest: 5b3a3bce889aa2536a760c373db6811b791df900810246f4e6d92c3061b28d08
-    name: dsconnector
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/dsconnector-1.261112.1713.tgz
     version: 1.261112.1713
   - apiVersion: v2
     appVersion: 1.261106.1151
@@ -679,16 +419,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/dss.tgz
-    version: 1.261112.1713
-  - apiVersion: v2
-    appVersion: 1.261112.1713
-    created: "2026-12-03T09:21:26.306325403Z"
-    description: Generic Chart
-    digest: da665009fa035c7e95186ae1132fd5872df84ebdfde87942e3ef782216351c71
-    name: dss
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/dss-1.261112.1713.tgz
     version: 1.261112.1713
   - apiVersion: v2
     appVersion: 1.261106.1151
@@ -722,16 +452,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/emailnotification.tgz
     version: 1.261025.1012
-  - apiVersion: v2
-    appVersion: 1.261025.1012
-    created: "2026-12-03T09:21:26.306891222Z"
-    description: Generic Chart
-    digest: 68ccdbe38d33d92849320fb861f3f1f1d8b19b1988e9c53a77a3398b49a04980
-    name: emailnotification
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/emailnotification-1.261025.1012.tgz
-    version: 1.261025.1012
   enduserservices:
   - apiVersion: v2
     appVersion: 1.261102.1138
@@ -742,16 +462,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/enduserservices.tgz
-    version: 1.261102.1138
-  - apiVersion: v2
-    appVersion: 1.261102.1138
-    created: "2026-12-03T09:21:26.307583921Z"
-    description: Generic Chart
-    digest: 5c740fd331828e1f57f44e20e5a6264583ca03bd6d528217612ea8eeaf4c7221
-    name: enduserservices
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/enduserservices-1.261102.1138.tgz
     version: 1.261102.1138
   featureservice:
   - apiVersion: v2
@@ -764,16 +474,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/featureservice.tgz
     version: 1.261022.1313
-  - apiVersion: v2
-    appVersion: 1.261022.1313
-    created: "2026-12-03T09:21:26.308169772Z"
-    description: Generic Chart
-    digest: da083d580c78fb293ba9ad78d0a0b6828e56151a7e45c5c5a39da74a2238778c
-    name: featureservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/featureservice-1.261022.1313.tgz
-    version: 1.261022.1313
   flexlmcompare:
   - apiVersion: v2
     appVersion: 1.261022.1218
@@ -785,16 +485,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/flexlmcompare.tgz
     version: 1.261022.1218
-  - apiVersion: v2
-    appVersion: 1.261022.1218
-    created: "2026-12-03T09:21:26.310384424Z"
-    description: Generic Chart
-    digest: 959def275cb8378ec03ed9eb53894651d89ceb6b2f27ad75293abe9f344d14f7
-    name: flexlmcompare
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/flexlmcompare-1.261022.1218.tgz
-    version: 1.261022.1218
   homepage:
   - apiVersion: v2
     appVersion: 1.261125.0956
@@ -805,16 +495,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/homepage.tgz
-    version: 1.261125.0956
-  - apiVersion: v2
-    appVersion: 1.261125.0956
-    created: "2026-12-03T09:21:26.311858307Z"
-    description: Generic Chart
-    digest: 335466291a5547181954a83cb929fc2e80112b06a8f8a9ca8eccd41f922b07cf
-    name: homepage
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/homepage-1.261125.0956.tgz
     version: 1.261125.0956
   - apiVersion: v2
     appVersion: 1.261110.0942
@@ -837,16 +517,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/homepageui.tgz
     version: 1.261124.1923
-  - apiVersion: v2
-    appVersion: 1.261124.1923
-    created: "2026-12-03T09:21:26.312526295Z"
-    description: Generic Chart
-    digest: 15d07c234b68593719730ee8f300731fd7281330f7374e1eab543efc30c47a03
-    name: homepageui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/homepageui-1.261124.1923.tgz
-    version: 1.261124.1923
   identity:
   - apiVersion: v2
     appVersion: 1.261123.1003
@@ -857,16 +527,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/identity.tgz
-    version: 1.261123.1003
-  - apiVersion: v2
-    appVersion: 1.261123.1003
-    created: "2026-12-03T09:21:26.314221045Z"
-    description: Generic Chart
-    digest: 93d8e5c3098386a18ae34512486373f5314b6d2e45d66c3d4d8c75e83097c79a
-    name: identity
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/identity-1.261123.1003.tgz
     version: 1.261123.1003
   - apiVersion: v2
     appVersion: 1.261028.1608
@@ -889,16 +549,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/identityapi.tgz
     version: 1.261022.1315
-  - apiVersion: v2
-    appVersion: 1.261022.1315
-    created: "2026-12-03T09:21:26.314963134Z"
-    description: Generic Chart
-    digest: 3c203018c5fdfd3d4a847606d05640cbed719724140ac00be06920bf116c31eb
-    name: identityapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/identityapi-1.261022.1315.tgz
-    version: 1.261022.1315
   identitydiscovery:
   - apiVersion: v2
     appVersion: 1.261022.1315
@@ -910,16 +560,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/identitydiscovery.tgz
     version: 1.261022.1315
-  - apiVersion: v2
-    appVersion: 1.261022.1315
-    created: "2026-12-03T09:21:26.315825809Z"
-    description: Generic Chart
-    digest: 36b9c5306143eb076836bcc4b7ab0b15373c71237cf0d02817996c897e555d9b
-    name: identitydiscovery
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/identitydiscovery-1.261022.1315.tgz
-    version: 1.261022.1315
   identityui:
   - apiVersion: v2
     appVersion: 1.261009.0812
@@ -930,16 +570,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/identityui.tgz
-    version: 1.261009.0812
-  - apiVersion: v2
-    appVersion: 1.261009.0812
-    created: "2026-12-03T09:21:26.31656611Z"
-    description: Generic Chart
-    digest: cc09b9938c6c4cac5799672c0a3288be2200edddcff6ddc09d6acfc7730136ab
-    name: identityui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/identityui-1.261009.0812.tgz
     version: 1.261009.0812
   integrationui:
   - apiVersion: v2
@@ -973,16 +603,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/kafkainitpod.tgz
-    version: 1.261118.1431
-  - apiVersion: v2
-    appVersion: 1.261118.1431
-    created: "2026-12-03T09:21:26.318082782Z"
-    description: Generic Chart
-    digest: 35d79d9dab1eb494e8c8b32cd3564ab761f10628bc01ac4fa109ad7f5936efcc
-    name: kafkainitpod
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/kafkainitpod-1.261118.1431.tgz
     version: 1.261118.1431
   - apiVersion: v2
     appVersion: 1.261104.1208
@@ -1026,16 +646,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licenseaccesscontrol.tgz
     version: 1.261110.1247
-  - apiVersion: v2
-    appVersion: 1.261110.1247
-    created: "2026-12-03T09:21:26.318734636Z"
-    description: Generic Chart
-    digest: 14f8b76a85aeee10cf7f9769ed677c76f9f39550d56cbacd358822441fb0d9b7
-    name: licenseaccesscontrol
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licenseaccesscontrol-1.261110.1247.tgz
-    version: 1.261110.1247
   licenseaccesscontrolui:
   - apiVersion: v2
     appVersion: 1.260928.0803
@@ -1059,16 +669,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/licenseallocationsui.tgz
     version: 1.261009.0654
   - apiVersion: v2
-    appVersion: 1.261009.0654
-    created: "2026-12-03T09:21:26.32105316Z"
-    description: Generic Chart
-    digest: 1541d9eca3445b6a9be507f0b4f3bfda88b88568cfdca16f5bf0222cdc377b94
-    name: licenseallocationsui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licenseallocationsui-1.261009.0654.tgz
-    version: 1.261009.0654
-  - apiVersion: v2
     appVersion: 1.260925.0804
     created: "2026-12-03T09:21:26.319558254Z"
     description: Generic Chart
@@ -1089,16 +689,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licenseautomationtool.tgz
     version: 1.261104.0904
-  - apiVersion: v2
-    appVersion: 1.261104.0904
-    created: "2026-12-03T09:21:26.32186768Z"
-    description: Generic Chart
-    digest: 3ecabb34ceb8b30718a1df1d15427eeeae00247b9320a8b8b406cf5ff32cefd0
-    name: licenseautomationtool
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licenseautomationtool-1.261104.0904.tgz
-    version: 1.261104.0904
   licenseconcurency:
   - apiVersion: v2
     appVersion: 1.261118.0911
@@ -1109,16 +699,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/licenseconcurency.tgz
-    version: 1.261118.0911
-  - apiVersion: v2
-    appVersion: 1.261118.0911
-    created: "2026-12-03T09:21:26.322591047Z"
-    description: Generic Chart
-    digest: 860a4777cd4d22b19dbee7ca422e857c791b01ed434bd667dc3fb75a86670830
-    name: licenseconcurency
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licenseconcurency-1.261118.0911.tgz
     version: 1.261118.0911
   licensefilecomparatormiddleware:
   - apiVersion: v2
@@ -1142,16 +722,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licensefilesmanagement.tgz
     version: 1.261022.1438
-  - apiVersion: v2
-    appVersion: 1.261022.1438
-    created: "2026-12-03T09:21:26.323138234Z"
-    description: Generic Chart
-    digest: b44977291d9029383866f8340f725afd023c7d68ab8604c1308f732169fc14ba
-    name: licensefilesmanagement
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licensefilesmanagement-1.261022.1438.tgz
-    version: 1.261022.1438
   licensefilesui:
   - apiVersion: v2
     appVersion: 1.261028.1337
@@ -1174,16 +744,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licenseharvester.tgz
     version: 1.261102.1137
-  - apiVersion: v2
-    appVersion: 1.261102.1137
-    created: "2026-12-03T09:21:26.323672558Z"
-    description: Generic Chart
-    digest: a48191534cd219b7b04594109ccd97740afc690d66ce4ead676d6d4a3707d8f4
-    name: licenseharvester
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licenseharvester-1.261102.1137.tgz
-    version: 1.261102.1137
   licensemanager:
   - apiVersion: v2
     appVersion: 1.261123.1531
@@ -1194,16 +754,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/licensemanager.tgz
-    version: 1.261123.1531
-  - apiVersion: v2
-    appVersion: 1.261123.1531
-    created: "2026-12-03T09:21:26.325567261Z"
-    description: Generic Chart
-    digest: fcbcd4af9c1f4a47bf44b03471cd1e66921a648e98be70b009186523327f9c9b
-    name: licensemanager
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licensemanager-1.261123.1531.tgz
     version: 1.261123.1531
   - apiVersion: v2
     appVersion: 1.261103.0641
@@ -1246,16 +796,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licensemanagerui.tgz
     version: 1.260907.0713
-  - apiVersion: v2
-    appVersion: 1.260907.0713
-    created: "2026-12-03T09:21:26.326280135Z"
-    description: Generic Chart
-    digest: bb5094d8688fb02e3fb8dd0e7c195ff626e84d2b088fb8f4e4a5f116f37f36b4
-    name: licensemanagerui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licensemanagerui-1.260907.0713.tgz
-    version: 1.260907.0713
   licenseserversui:
   - apiVersion: v2
     appVersion: 1.261002.1341
@@ -1278,16 +818,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licensesui.tgz
     version: 1.260925.0802
-  - apiVersion: v2
-    appVersion: 1.260925.0802
-    created: "2026-12-03T09:21:26.327426378Z"
-    description: Generic Chart
-    digest: 93728ba94bf7b595602176cf197d63d73c71c10367bb9e38cd778e04935418d1
-    name: licensesui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licensesui-1.260925.0802.tgz
-    version: 1.260925.0802
   licopsconfiguration:
   - apiVersion: v2
     appVersion: 1.261123.0724
@@ -1299,16 +829,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/licopsconfiguration.tgz
     version: 1.261123.0724
-  - apiVersion: v2
-    appVersion: 1.261123.0724
-    created: "2026-12-03T09:21:26.328067043Z"
-    description: Generic Chart
-    digest: f89ff8fa1e877201fbe87a19f0f061ef8e2af946324d72472d1f6e26ad4ad5f4
-    name: licopsconfiguration
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licopsconfiguration-1.261123.0724.tgz
-    version: 1.261123.0724
   licopsconfigurationui:
   - apiVersion: v2
     appVersion: 1.261123.1016
@@ -1319,16 +839,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/licopsconfigurationui.tgz
-    version: 1.261123.1016
-  - apiVersion: v2
-    appVersion: 1.261123.1016
-    created: "2026-12-03T09:21:26.329771512Z"
-    description: Generic Chart
-    digest: 8ce3c92ab0ac3c919cda0de6889298408f108f8f191c922257638a2155bb0b1d
-    name: licopsconfigurationui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/licopsconfigurationui-1.261123.1016.tgz
     version: 1.261123.1016
   - apiVersion: v2
     appVersion: 1.261123.0724
@@ -1361,16 +871,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/navigationservice.tgz
-    version: 1.261130.1105
-  - apiVersion: v2
-    appVersion: 1.261130.1105
-    created: "2026-12-03T09:21:26.332702049Z"
-    description: Generic Chart
-    digest: 3a7d7a9749df95fc4d2c56a25c36ce3598ac12828f84bf8af4da278822c8a56f
-    name: navigationservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/navigationservice-1.261130.1105.tgz
     version: 1.261130.1105
   - apiVersion: v2
     appVersion: 1.261105.1344
@@ -1414,16 +914,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/navigationui.tgz
     version: 1.261130.1105
   - apiVersion: v2
-    appVersion: 1.261130.1105
-    created: "2026-12-03T09:21:26.333869411Z"
-    description: Generic Chart
-    digest: 5dd879a62bee0f28d59d61b7c85751a1cc4f3b3bfccf9a600134c0c795fdfc57
-    name: navigationui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/navigationui-1.261130.1105.tgz
-    version: 1.261130.1105
-  - apiVersion: v2
     appVersion: 1.261105.1345
     created: "2026-12-03T09:21:26.333287786Z"
     description: Generic Chart
@@ -1443,16 +933,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/notificationgateway.tgz
-    version: 1.261025.1012
-  - apiVersion: v2
-    appVersion: 1.261025.1012
-    created: "2026-12-03T09:21:26.334473725Z"
-    description: Generic Chart
-    digest: 72888da83bec72a1bf92a263961bdf6966c3b7b2f02ff5974d06501e8edce428
-    name: notificationgateway
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/notificationgateway-1.261025.1012.tgz
     version: 1.261025.1012
   notificationui:
   - apiVersion: v2
@@ -1529,6 +1009,16 @@ entries:
     - https://openlm-helm.github.io/helmcharts/versions/openlm_config_generic-26.1117.723.tgz
     version: 26.1117.723
   - apiVersion: v2
+    appVersion: 26.123.927
+    created: "2026-12-03T09:27:27.328653939Z"
+    description: Generic Chart
+    digest: 770d2f9fc23b7a138cf674b9d580c4e2434c054dd18814d6a958c8a37f3569a1
+    name: openlm-config-generic
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/openlm_config_generic-26.123.927.tgz
+    version: 26.123.927
+  - apiVersion: v2
     appVersion: 26.123.920
     created: "2026-12-03T09:21:26.110018874Z"
     description: Generic Chart
@@ -1548,16 +1038,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/openlm-gateway.tgz
-    version: 1.261012.0600
-  - apiVersion: v2
-    appVersion: 1.261012.0600
-    created: "2026-12-03T09:21:26.3349151Z"
-    description: Generic Chart
-    digest: 7f194d9cc42b54d42160748c5cd00eb66e35346627442aa3dd4f56f0dc2518dc
-    name: openlm-gateway
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/openlm-gateway-1.261012.0600.tgz
     version: 1.261012.0600
   openlm-logging-config-generic:
   - apiVersion: v2
@@ -2021,457 +1501,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/openlm-platform.tgz
-    version: 1.0.0-rc.5
-  - apiVersion: v2
-    appVersion: 1.0.0-rc.5
-    created: "2026-12-03T09:21:26.865341242Z"
-    dependencies:
-    - condition: anonymizationui.enabled
-      name: anonymizationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1336
-    - condition: licenseaccesscontrolui.enabled
-      name: licenseaccesscontrolui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260928.0803
-    - condition: processmanager.enabled
-      name: processmanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261111.1325
-    - condition: servicenowalertintegration.enabled
-      name: servicenowalertintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.0551
-    - condition: reportingdatarecovery.enabled
-      name: reportingdatarecovery
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1117
-    - condition: flexlmcompare.enabled
-      name: flexlmcompare
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1218
-    - condition: admissionwebhook.enabled
-      name: admissionwebhook
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260819.1521
-    - condition: softwareassetmanagementui.enabled
-      name: softwareassetmanagementui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1116
-    - condition: denialservice.enabled
-      name: denialservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1438
-    - condition: dssui.enabled
-      name: dssui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260929.0931
-    - condition: alertsservice.enabled
-      name: alertsservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1138
-    - condition: personaldashboard.enabled
-      name: personaldashboard
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1138
-    - condition: licensemanagerui.enabled
-      name: licensemanagerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0642
-    - condition: ticketingnotification.enabled
-      name: ticketingnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1012
-    - condition: agentshubui.enabled
-      name: agentshubui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1139
-    - condition: licenseconcurency.enabled
-      name: licenseconcurency
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1143
-    - condition: operationalapi.enabled
-      name: operationalapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261110.1450
-    - condition: dsconnector.enabled
-      name: dsconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261106.1151
-    - condition: openlm-gateway.enabled
-      name: openlm-gateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261012.0600
-    - condition: routerui.enabled
-      name: routerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261008.0932
-    - condition: licensefilesui.enabled
-      name: licensefilesui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1337
-    - condition: donglemonitoringui.enabled
-      name: donglemonitoringui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1137
-    - condition: projectsserviceui.enabled
-      name: projectsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1344
-    - condition: brokerhubconnector.enabled
-      name: brokerhubconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1312
-    - condition: projectsservicemigration.enabled
-      name: projectsservicemigration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260528.0942
-    - condition: sparkmongo.enabled
-      name: sparkmongo
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260909.1127
-    - condition: brokerhub.enabled
-      name: brokerhub
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0649
-    - condition: licenseserversui.enabled
-      name: licenseserversui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261002.1341
-    - condition: auditservice.enabled
-      name: auditservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261105.0952
-    - condition: agentactivitymanager.enabled
-      name: agentactivitymanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1137
-    - condition: integrationui.enabled
-      name: integrationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261005.1134
-    - condition: cloudbroker.enabled
-      name: cloudbroker
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0719
-    - condition: routerconsolidatorwriter.enabled
-      name: routerconsolidatorwriter
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260731.0545
-    - condition: vlm.enabled
-      name: vlm
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261105.1411
-    - condition: openlm-apigateway.enabled
-      name: openlm-apigateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 4.1.0
-    - condition: mlprediction.enabled
-      name: mlprediction
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1009
-    - condition: navigationui.enabled
-      name: navigationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261105.1345
-    - condition: dbconfigurationtoolui.enabled
-      name: dbconfigurationtoolui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1451
-    - condition: identitydiscovery.enabled
-      name: identitydiscovery
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1315
-    - condition: licenseaccesscontrol.enabled
-      name: licenseaccesscontrol
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261110.1247
-    - condition: sparkanonymization.enabled
-      name: sparkanonymization
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260717.0645
-    - condition: softwareassetmanagement.enabled
-      name: softwareassetmanagement
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261116.0524
-    - condition: alldbupgradeapi.enabled
-      name: alldbupgradeapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1313
-    - condition: licensesui.enabled
-      name: licensesui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0802
-    - condition: cloudbrokerui.enabled
-      name: cloudbrokerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0719
-    - condition: dashboardui.enabled
-      name: dashboardui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260827.1118
-    - condition: pushnotification.enabled
-      name: pushnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1012
-    - condition: officetimecalculation.enabled
-      name: officetimecalculation
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260909.1208
-    - condition: sessioncreator.enabled
-      name: sessioncreator
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261111.1031
-    - condition: servicenowemintegration.enabled
-      name: servicenowemintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260904.0909
-    - condition: productsserviceui.enabled
-      name: productsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260922.1302
-    - condition: alertsserviceui.enabled
-      name: alertsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1138
-    - condition: dss.enabled
-      name: dss
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261106.1151
-    - condition: useravailibility.enabled
-      name: useravailibility
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261106.1423
-    - condition: usersandgroupsserviceui.enabled
-      name: usersandgroupsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1116
-    - condition: licenseautomationtool.enabled
-      name: licenseautomationtool
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.0904
-    - condition: homepageui.enabled
-      name: homepageui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1126
-    - condition: donglemonitoring.enabled
-      name: donglemonitoring
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1137
-    - condition: licenseallocationsui.enabled
-      name: licenseallocationsui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261009.0654
-    - condition: enduserservices.enabled
-      name: enduserservices
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1138
-    - condition: projectsserviceapi.enabled
-      name: projectsserviceapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1334
-    - condition: notificationui.enabled
-      name: notificationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1337
-    - condition: featureservice.enabled
-      name: featureservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1313
-    - condition: kafkainitpod.enabled
-      name: kafkainitpod
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1208
-    - condition: routerapi.enabled
-      name: routerapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261006.0752
-    - condition: platformhealth.enabled
-      name: platformhealth
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260820.1429
-    - condition: sparkpgdb.enabled
-      name: sparkpgdb
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260902.0959
-    - condition: licensemanager.enabled
-      name: licensemanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0641
-    - condition: kafkatosqsintegration.enabled
-      name: kafkatosqsintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260514.1225
-    - condition: kafka-rest-proxy.enabled
-      name: kafka-rest-proxy
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 7.5.2
-    - condition: servicenowcreds.enabled
-      name: servicenowcreds
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261111.0712
-    - condition: anonymization.enabled
-      name: anonymization
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1350
-    - condition: identityapi.enabled
-      name: identityapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1315
-    - condition: identityui.enabled
-      name: identityui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261009.0812
-    - condition: usageservice.enabled
-      name: usageservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1438
-    - condition: dashboardapi.enabled
-      name: dashboardapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260824.1556
-    - condition: licenseharvester.enabled
-      name: licenseharvester
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1137
-    - condition: productservice.enabled
-      name: productservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1233
-    - condition: server.enabled
-      name: server
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261108.1309
-    - condition: samcatalog.enabled
-      name: samcatalog
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261116.0602
-    - condition: subscriptionoptimizer.enabled
-      name: subscriptionoptimizer
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1137
-    - condition: disposabletokens.enabled
-      name: disposabletokens
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1319
-    - condition: vlmui.enabled
-      name: vlmui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261030.1116
-    - condition: uiconfigurationserviceui.enabled
-      name: uiconfigurationserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261110.0950
-    - condition: auditserviceui.enabled
-      name: auditserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261030.1116
-    - condition: brokerhubui.enabled
-      name: brokerhubui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0649
-    - condition: agentshub.enabled
-      name: agentshub
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1139
-    - condition: processmanagerui.enabled
-      name: processmanagerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261111.1037
-    - condition: usersandgroupsmigrationservice.enabled
-      name: usersandgroupsmigrationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260528.0944
-    - condition: licensefilecomparatormiddleware.enabled
-      name: licensefilecomparatormiddleware
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260824.0831
-    - condition: notificationgateway.enabled
-      name: notificationgateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1012
-    - condition: catalogenrichment.enabled
-      name: catalogenrichment
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1205
-    - condition: usersandgroupsservice.enabled
-      name: usersandgroupsservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261027.0857
-    - condition: reportconnector.enabled
-      name: reportconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260526.0903
-    - condition: usageui.enabled
-      name: usageui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0804
-    - condition: samcatalogui.enabled
-      name: samcatalogui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0852
-    - condition: reportingdataapi.enabled
-      name: reportingdataapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261113.0637
-    - condition: uiconfigurationservice.enabled
-      name: uiconfigurationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261110.0950
-    - condition: denialsui.enabled
-      name: denialsui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0803
-    - condition: navigationservice.enabled
-      name: navigationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261105.1344
-    - condition: homepage.enabled
-      name: homepage
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261110.0942
-    - condition: servicenowconnectoretl.enabled
-      name: servicenowconnectoretl
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261005.0904
-    - condition: identity.enabled
-      name: identity
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1608
-    - condition: allocationservice.enabled
-      name: allocationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261026.0810
-    - condition: complianceserviceui.enabled
-      name: complianceserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261008.1125
-    - condition: licensefilesmanagement.enabled
-      name: licensefilesmanagement
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261022.1438
-    - condition: routeringestgateway.enabled
-      name: routeringestgateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260803.0810
-    - condition: complianceservice.enabled
-      name: complianceservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1233
-    - condition: emailnotification.enabled
-      name: emailnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1012
-    - condition: sparkmssql.enabled
-      name: sparkmssql
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260819.1220
-    description: Generic Chart
-    digest: 8865c02d91451a5a7266a9b4a5b338ccb1bc122a9b95f3d1e3f2f26c9fbf13fb
-    name: openlm-platform
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/openlm-platform-1.0.0-rc.5.tgz
     version: 1.0.0-rc.5
   - apiVersion: v2
     appVersion: 1.0.0-rc.4
@@ -4953,461 +3982,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/openlm_mono.tgz
     version: 1.261105.1348
   - apiVersion: v2
-    appVersion: 1.261105.1348
-    created: "2026-12-03T09:21:27.086013547Z"
-    dependencies:
-    - condition: anonymizationui.enabled
-      name: anonymizationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1336
-    - condition: licenseaccesscontrolui.enabled
-      name: licenseaccesscontrolui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260928.0803
-    - condition: processmanager.enabled
-      name: processmanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.0842
-    - condition: servicenowalertintegration.enabled
-      name: servicenowalertintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261026.0906
-    - condition: reportingdatarecovery.enabled
-      name: reportingdatarecovery
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1117
-    - condition: flexlmcompare.enabled
-      name: flexlmcompare
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260903.0837
-    - condition: admissionwebhook.enabled
-      name: admissionwebhook
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260819.1521
-    - condition: softwareassetmanagementui.enabled
-      name: softwareassetmanagementui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.0907
-    - condition: denialservice.enabled
-      name: denialservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260926.0002
-    - condition: dssui.enabled
-      name: dssui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260929.0931
-    - condition: alertsservice.enabled
-      name: alertsservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0914
-    - condition: personaldashboard.enabled
-      name: personaldashboard
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0917
-    - condition: licensemanagerui.enabled
-      name: licensemanagerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0642
-    - condition: ticketingnotification.enabled
-      name: ticketingnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260630.0930
-    - condition: agentshubui.enabled
-      name: agentshubui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1025
-    - condition: licenseconcurency.enabled
-      name: licenseconcurency
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1143
-    - condition: operationalapi.enabled
-      name: operationalapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261011.0708
-    - condition: dsconnector.enabled
-      name: dsconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260819.0952
-    - condition: routerui.enabled
-      name: routerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261008.0932
-    - condition: licensefilesui.enabled
-      name: licensefilesui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1337
-    - condition: donglemonitoringui.enabled
-      name: donglemonitoringui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0915
-    - condition: projectsserviceui.enabled
-      name: projectsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1344
-    - condition: brokerhubconnector.enabled
-      name: brokerhubconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1352
-    - condition: projectsservicemigration.enabled
-      name: projectsservicemigration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260528.0942
-    - condition: sparkmongo.enabled
-      name: sparkmongo
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261102.1150
-    - condition: brokerhub.enabled
-      name: brokerhub
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0649
-    - condition: licenseserversui.enabled
-      name: licenseserversui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261002.1341
-    - condition: auditservice.enabled
-      name: auditservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261007.1239
-    - condition: agentactivitymanager.enabled
-      name: agentactivitymanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1026
-    - condition: integrationui.enabled
-      name: integrationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261005.1134
-    - condition: cloudbroker.enabled
-      name: cloudbroker
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0719
-    - condition: routerconsolidatorwriter.enabled
-      name: routerconsolidatorwriter
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260731.0545
-    - condition: vlm.enabled
-      name: vlm
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261007.1442
-    - condition: openlm-apigateway.enabled
-      name: openlm-apigateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 4.1.0
-    - condition: mlprediction.enabled
-      name: mlprediction
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261025.1009
-    - condition: navigationui.enabled
-      name: navigationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1026
-    - condition: dbconfigurationtoolui.enabled
-      name: dbconfigurationtoolui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1451
-    - condition: identitydiscovery.enabled
-      name: identitydiscovery
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261020.0718
-    - condition: licenseaccesscontrol.enabled
-      name: licenseaccesscontrol
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260928.0802
-    - condition: sparkanonymization.enabled
-      name: sparkanonymization
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260717.0645
-    - condition: softwareassetmanagement.enabled
-      name: softwareassetmanagement
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261027.1316
-    - condition: alldbupgradeapi.enabled
-      name: alldbupgradeapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1352
-    - condition: licensesui.enabled
-      name: licensesui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0802
-    - condition: cloudbrokerui.enabled
-      name: cloudbrokerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0719
-    - condition: dashboardui.enabled
-      name: dashboardui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260827.1118
-    - condition: pushnotification.enabled
-      name: pushnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260630.0930
-    - condition: officetimecalculation.enabled
-      name: officetimecalculation
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260909.1208
-    - condition: sessioncreator.enabled
-      name: sessioncreator
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.0841
-    - condition: servicenowemintegration.enabled
-      name: servicenowemintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260904.0909
-    - condition: productsserviceui.enabled
-      name: productsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260922.1302
-    - condition: alertsserviceui.enabled
-      name: alertsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0914
-    - condition: dss.enabled
-      name: dss
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261009.1114
-    - condition: useravailibility.enabled
-      name: useravailibility
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260609.0738
-    - condition: usersandgroupsserviceui.enabled
-      name: usersandgroupsserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1116
-    - condition: licenseautomationtool.enabled
-      name: licenseautomationtool
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261026.0905
-    - condition: homepageui.enabled
-      name: homepageui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1126
-    - condition: donglemonitoring.enabled
-      name: donglemonitoring
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0914
-    - condition: licenseallocationsui.enabled
-      name: licenseallocationsui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0804
-    - condition: enduserservices.enabled
-      name: enduserservices
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0917
-    - condition: projectsserviceapi.enabled
-      name: projectsserviceapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260707.1154
-    - condition: notificationui.enabled
-      name: notificationui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1337
-    - condition: featureservice.enabled
-      name: featureservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1350
-    - condition: kafkainitpod.enabled
-      name: kafkainitpod
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1208
-    - condition: routerapi.enabled
-      name: routerapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261006.0752
-    - condition: platformhealth.enabled
-      name: platformhealth
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260820.1429
-    - condition: sparkpgdb.enabled
-      name: sparkpgdb
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260902.0959
-    - condition: licensemanager.enabled
-      name: licensemanager
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0641
-    - condition: kafkatosqsintegration.enabled
-      name: kafkatosqsintegration
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260514.1225
-    - condition: kafka-rest-proxy.enabled
-      name: kafka-rest-proxy
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 7.5.2
-    - condition: servicenowcreds.enabled
-      name: servicenowcreds
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261023.1259
-    - condition: anonymization.enabled
-      name: anonymization
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260813.1044
-    - condition: identityapi.enabled
-      name: identityapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260922.0819
-    - condition: identityui.enabled
-      name: identityui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260928.1240
-    - condition: usageservice.enabled
-      name: usageservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260731.0001
-    - condition: dashboardapi.enabled
-      name: dashboardapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260824.1556
-    - condition: licenseharvester.enabled
-      name: licenseharvester
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0916
-    - condition: productservice.enabled
-      name: productservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261001.0010
-    - condition: server.enabled
-      name: server
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261018.1359
-    - condition: samcatalog.enabled
-      name: samcatalog
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261014.1512
-    - condition: subscriptionoptimizer.enabled
-      name: subscriptionoptimizer
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260917.0915
-    - condition: disposabletokens.enabled
-      name: disposabletokens
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1224
-    - condition: vlmui.enabled
-      name: vlmui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261007.1442
-    - condition: uiconfigurationserviceui.enabled
-      name: uiconfigurationserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261028.1452
-    - condition: auditserviceui.enabled
-      name: auditserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261007.1239
-    - condition: brokerhubui.enabled
-      name: brokerhubui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261103.0649
-    - condition: agentshub.enabled
-      name: agentshub
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1025
-    - condition: processmanagerui.enabled
-      name: processmanagerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1116
-    - condition: usersandgroupsmigrationservice.enabled
-      name: usersandgroupsmigrationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260528.0944
-    - condition: licensefilecomparatormiddleware.enabled
-      name: licensefilecomparatormiddleware
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260824.0831
-    - condition: notificationgateway.enabled
-      name: notificationgateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260630.0930
-    - condition: catalogenrichment.enabled
-      name: catalogenrichment
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260923.1205
-    - condition: usersandgroupsservice.enabled
-      name: usersandgroupsservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260812.1259
-    - condition: reportconnector.enabled
-      name: reportconnector
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260526.0903
-    - condition: usageui.enabled
-      name: usageui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0804
-    - condition: samcatalogui.enabled
-      name: samcatalogui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1318
-    - condition: reportingdataapi.enabled
-      name: reportingdataapi
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261014.1013
-    - condition: uiconfigurationservice.enabled
-      name: uiconfigurationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260803.0810
-    - condition: denialsui.enabled
-      name: denialsui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260925.0803
-    - condition: agentactivitymanagerui.enabled
-      name: agentactivitymanagerui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261016.1026
-    - condition: navigationservice.enabled
-      name: navigationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.0948
-    - condition: homepage.enabled
-      name: homepage
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261015.1125
-    - condition: denialsaggregation.enabled
-      name: denialsaggregation
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261104.1107
-    - condition: servicenowconnectoretl.enabled
-      name: servicenowconnectoretl
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261005.0904
-    - condition: identity.enabled
-      name: identity
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261013.0854
-    - condition: allocationservice.enabled
-      name: allocationservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260914.1052
-    - condition: complianceserviceui.enabled
-      name: complianceserviceui
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261008.1125
-    - condition: licensefilesmanagement.enabled
-      name: licensefilesmanagement
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260723.1100
-    - condition: routeringestgateway.enabled
-      name: routeringestgateway
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260803.0810
-    - condition: complianceservice.enabled
-      name: complianceservice
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.261008.0825
-    - condition: emailnotification.enabled
-      name: emailnotification
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260630.0930
-    - condition: sparkmssql.enabled
-      name: sparkmssql
-      repository: https://openlm-helm.github.io/helmcharts
-      version: 1.260819.1220
-    description: Generic Chart
-    digest: 319c1d71c2f68a2c1b980799e6e192936f902f93415e7336d824ecd89fb7c581
-    name: openlm_mono
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/openlm_mono-1.261105.1348.tgz
-    version: 1.261105.1348
-  - apiVersion: v2
     appVersion: 1.261029.0429
     created: "2026-12-03T09:21:26.97855849Z"
     dependencies:
@@ -6380,16 +4954,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/operationalapi.tgz
     version: 1.261110.1450
-  - apiVersion: v2
-    appVersion: 1.261110.1450
-    created: "2026-12-03T09:21:27.086802081Z"
-    description: Generic Chart
-    digest: 67e6b098a41c07e25b7443ba22484d112592f15e297676c111c3f5dd8b649e5f
-    name: operationalapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/operationalapi-1.261110.1450.tgz
-    version: 1.261110.1450
   personaldashboard:
   - apiVersion: v2
     appVersion: 1.261102.1138
@@ -6400,16 +4964,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/personaldashboard.tgz
-    version: 1.261102.1138
-  - apiVersion: v2
-    appVersion: 1.261102.1138
-    created: "2026-12-03T09:21:27.08751892Z"
-    description: Generic Chart
-    digest: 48be01fd2dee9ca58b9230b3874f364e211df1dfd79e5630f8af2f3ddf071cc9
-    name: personaldashboard
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/personaldashboard-1.261102.1138.tgz
     version: 1.261102.1138
   platformhealth:
   - apiVersion: v2
@@ -6434,16 +4988,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/processmanager.tgz
     version: 1.261201.1345
   - apiVersion: v2
-    appVersion: 1.261201.1345
-    created: "2026-12-03T09:21:27.088772075Z"
-    description: Generic Chart
-    digest: ad7c868e4310aaba57b49e416f09761d20c6a08fe9e42e97cdd15454fa554a9b
-    name: processmanager
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/processmanager-1.261201.1345.tgz
-    version: 1.261201.1345
-  - apiVersion: v2
     appVersion: 1.261111.1325
     created: "2026-12-03T09:21:27.088119333Z"
     description: Generic Chart
@@ -6463,16 +5007,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/processmanagerui.tgz
-    version: 1.261201.1346
-  - apiVersion: v2
-    appVersion: 1.261201.1346
-    created: "2026-12-03T09:21:27.090067403Z"
-    description: Generic Chart
-    digest: 088b6c5529b24bd4059e20837fe4a374167adea183409d22743c649732f5014a
-    name: processmanagerui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/processmanagerui-1.261201.1346.tgz
     version: 1.261201.1346
   - apiVersion: v2
     appVersion: 1.261111.1037
@@ -6495,16 +5029,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/productservice.tgz
     version: 1.261104.1233
-  - apiVersion: v2
-    appVersion: 1.261104.1233
-    created: "2026-12-03T09:21:27.090749764Z"
-    description: Generic Chart
-    digest: 42006296a9d6053a9093cfec4f89d75040aad63a563b7d226d0c8abd2cbafa8f
-    name: productservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/productservice-1.261104.1233.tgz
-    version: 1.261104.1233
   productsserviceui:
   - apiVersion: v2
     appVersion: 1.260922.1302
@@ -6526,16 +5050,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/projectsserviceapi.tgz
-    version: 1.261022.1334
-  - apiVersion: v2
-    appVersion: 1.261022.1334
-    created: "2026-12-03T09:21:27.091429209Z"
-    description: Generic Chart
-    digest: a571c4d3b9476e45c1ee94006a47db089c958679dbe508667e7f030c01133cdf
-    name: projectsserviceapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/projectsserviceapi-1.261022.1334.tgz
     version: 1.261022.1334
   projectsservicemigration:
   - apiVersion: v2
@@ -6570,16 +5084,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/pushnotification.tgz
     version: 1.261025.1012
-  - apiVersion: v2
-    appVersion: 1.261025.1012
-    created: "2026-12-03T09:21:27.092015486Z"
-    description: Generic Chart
-    digest: be3040a676cad6fb63cc9a49632691a8446026f8776919f6b65072ef147b0853
-    name: pushnotification
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/pushnotification-1.261025.1012.tgz
-    version: 1.261025.1012
   reportconnector:
   - apiVersion: v2
     appVersion: 1.260526.0903
@@ -6601,16 +5105,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/reportingdataapi.tgz
-    version: 1.261130.0648
-  - apiVersion: v2
-    appVersion: 1.261130.0648
-    created: "2026-12-03T09:21:27.094054605Z"
-    description: Generic Chart
-    digest: 341bbc2261c0730e9cdf37f4e72e195fa0bbb7a4a697a15c3328cc9c82c64f4e
-    name: reportingdataapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/reportingdataapi-1.261130.0648.tgz
     version: 1.261130.0648
   - apiVersion: v2
     appVersion: 1.261113.0637
@@ -6653,16 +5147,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/reportingdatarecovery.tgz
     version: 1.260909.1312
-  - apiVersion: v2
-    appVersion: 1.260909.1312
-    created: "2026-12-03T09:21:27.094815801Z"
-    description: Generic Chart
-    digest: 8b1084cdaaad600252fa0261f110fa473e513f040cb8a32c06915f8e97dd796d
-    name: reportingdatarecovery
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/reportingdatarecovery-1.260909.1312.tgz
-    version: 1.260909.1312
   reportingmcpapi:
   - apiVersion: v2
     appVersion: 1.261119.1034
@@ -6673,16 +5157,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/reportingmcpapi.tgz
-    version: 1.261119.1034
-  - apiVersion: v2
-    appVersion: 1.261119.1034
-    created: "2026-12-03T09:21:27.096169195Z"
-    description: Generic Chart
-    digest: 7856ab96d20adc6b14dda14771ea330899507c7cd7a0f7f954c044ed004866fc
-    name: reportingmcpapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/reportingmcpapi-1.261119.1034.tgz
     version: 1.261119.1034
   reportingmcpserver:
   - apiVersion: v2
@@ -6695,16 +5169,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/reportingmcpserver.tgz
     version: 1.261119.1033
-  - apiVersion: v2
-    appVersion: 1.261119.1033
-    created: "2026-12-03T09:21:27.096869884Z"
-    description: Generic Chart
-    digest: 021bc704cbfc880a92039c7a3293d58bcb17a940a8e2290543ae235344a49ae5
-    name: reportingmcpserver
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/reportingmcpserver-1.261119.1033.tgz
-    version: 1.261119.1033
   resourcetracking:
   - apiVersion: v2
     appVersion: 1.261124.1014
@@ -6715,16 +5179,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/resourcetracking.tgz
-    version: 1.261124.1014
-  - apiVersion: v2
-    appVersion: 1.261124.1014
-    created: "2026-12-03T09:21:27.097708041Z"
-    description: Generic Chart
-    digest: 1a556f63ed71f72e26241082a53c35bd6527ec11746fa34f5bf04e6057bd7d30
-    name: resourcetracking
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/resourcetracking-1.261124.1014.tgz
     version: 1.261124.1014
   resourcetrackingui:
   - apiVersion: v2
@@ -6737,16 +5191,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/resourcetrackingui.tgz
     version: 1.261125.1347
-  - apiVersion: v2
-    appVersion: 1.261125.1347
-    created: "2026-12-03T09:21:27.098531461Z"
-    description: Generic Chart
-    digest: a6b64f3bedcf09e92a4e1c24c6e110f291b246785aa3b16ba80550fab31ac64f
-    name: resourcetrackingui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/resourcetrackingui-1.261125.1347.tgz
-    version: 1.261125.1347
   routerapi:
   - apiVersion: v2
     appVersion: 1.261123.0724
@@ -6757,16 +5201,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/routerapi.tgz
-    version: 1.261123.0724
-  - apiVersion: v2
-    appVersion: 1.261123.0724
-    created: "2026-12-03T09:21:27.099279063Z"
-    description: Generic Chart
-    digest: eb86b7560114d069714a294378ec9d5f3e88f54a3d2cb09231fd9f7e4e805ecc
-    name: routerapi
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/routerapi-1.261123.0724.tgz
     version: 1.261123.0724
   routerconsolidatorwriter:
   - apiVersion: v2
@@ -6802,16 +5236,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/routerui.tgz
     version: 1.261123.1015
   - apiVersion: v2
-    appVersion: 1.261123.1015
-    created: "2026-12-03T09:21:27.102306665Z"
-    description: Generic Chart
-    digest: bb3e1550d61cee76b032c592fb89f3c7c69f7b89f9b1b9068cb296a5f66db718
-    name: routerui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/routerui-1.261123.1015.tgz
-    version: 1.261123.1015
-  - apiVersion: v2
     appVersion: 1.261123.0724
     created: "2026-12-03T09:21:27.101068069Z"
     description: Generic Chart
@@ -6832,16 +5256,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/samcatalog.tgz
     version: 1.261116.0602
-  - apiVersion: v2
-    appVersion: 1.261116.0602
-    created: "2026-12-03T09:21:27.103101745Z"
-    description: Generic Chart
-    digest: dc17a06558ae834fafc8e2f9015e7c7d6d7e2b8d287283222ecd634818300f42
-    name: samcatalog
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/samcatalog-1.261116.0602.tgz
-    version: 1.261116.0602
   samcatalogui:
   - apiVersion: v2
     appVersion: 1.261116.1232
@@ -6852,16 +5266,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/samcatalogui.tgz
-    version: 1.261116.1232
-  - apiVersion: v2
-    appVersion: 1.261116.1232
-    created: "2026-12-03T09:21:27.104341356Z"
-    description: Generic Chart
-    digest: 21faa0963beb3f4479083c0090112a4022f977c406f4441b1bc0d66fcabc2131
-    name: samcatalogui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/samcatalogui-1.261116.1232.tgz
     version: 1.261116.1232
   - apiVersion: v2
     appVersion: 1.261103.0852
@@ -6885,16 +5289,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/schemamigrationservice.tgz
     version: 1.261203.0650
   - apiVersion: v2
-    appVersion: 1.261203.0650
-    created: "2026-12-03T09:21:27.10537277Z"
-    description: Generic Chart
-    digest: a4b3261de795bd57f643ac53b0b6d2a2f49e18b51626c64b718c0e39a806de05
-    name: schemamigrationservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/schemamigrationservice-1.261203.0650.tgz
-    version: 1.261203.0650
-  - apiVersion: v2
     appVersion: 1.261120.1028
     created: "2026-12-03T09:21:27.104882095Z"
     description: Generic Chart
@@ -6915,16 +5309,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/server.tgz
     version: 1.261108.1309
-  - apiVersion: v2
-    appVersion: 1.261108.1309
-    created: "2026-12-03T09:21:27.106023128Z"
-    description: Generic Chart
-    digest: 981c7a45c5e5d54a1a616e6633106bec04afa6924ffc4ed0e8a75d49163cad6a
-    name: server
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/server-1.261108.1309.tgz
-    version: 1.261108.1309
   servicenowalertintegration:
   - apiVersion: v2
     appVersion: 1.261102.0551
@@ -6935,16 +5319,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/servicenowalertintegration.tgz
-    version: 1.261102.0551
-  - apiVersion: v2
-    appVersion: 1.261102.0551
-    created: "2026-12-03T09:21:27.107323369Z"
-    description: Generic Chart
-    digest: a7e850c54ec05f3f27bda06313d2eae6de33e52458ed029d7e87db1540c6e06c
-    name: servicenowalertintegration
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/servicenowalertintegration-1.261102.0551.tgz
     version: 1.261102.0551
   - apiVersion: v2
     appVersion: 1.261026.0906
@@ -6968,16 +5342,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/servicenowconnectoretl.tgz
     version: 1.261201.1145
   - apiVersion: v2
-    appVersion: 1.261201.1145
-    created: "2026-12-03T09:21:27.108558819Z"
-    description: Generic Chart
-    digest: f18f3edbd0fb655dc05ad13508ea54722cc622f6bc1489a252620c01dbac2c44
-    name: servicenowconnectoretl
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/servicenowconnectoretl-1.261201.1145.tgz
-    version: 1.261201.1145
-  - apiVersion: v2
     appVersion: 1.261125.0726
     created: "2026-12-03T09:21:27.107903405Z"
     description: Generic Chart
@@ -6997,16 +5361,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/servicenowcreds.tgz
-    version: 1.261126.0822
-  - apiVersion: v2
-    appVersion: 1.261126.0822
-    created: "2026-12-03T09:21:27.110429938Z"
-    description: Generic Chart
-    digest: c215b2987f4b049b09d8a5f0c2d39f6eddfc88d01dcb4ec4dde723c72b9ef606
-    name: servicenowcreds
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/servicenowcreds-1.261126.0822.tgz
     version: 1.261126.0822
   - apiVersion: v2
     appVersion: 1.261111.0738
@@ -7050,16 +5404,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/sessioncreator.tgz
     version: 1.261111.1031
-  - apiVersion: v2
-    appVersion: 1.261111.1031
-    created: "2026-12-03T09:21:27.11101719Z"
-    description: Generic Chart
-    digest: ef25763f91f273a8e3797432002dfdeaacf6403d022769d06192bdabc0c11640
-    name: sessioncreator
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/sessioncreator-1.261111.1031.tgz
-    version: 1.261111.1031
   softwareassetmanagement:
   - apiVersion: v2
     appVersion: 1.261116.0524
@@ -7070,16 +5414,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/softwareassetmanagement.tgz
-    version: 1.261116.0524
-  - apiVersion: v2
-    appVersion: 1.261116.0524
-    created: "2026-12-03T09:21:27.113862859Z"
-    description: Generic Chart
-    digest: b544f7b845917e71d7d9b0b6c469c0eefea6f586d269512154082e3eb8d66606
-    name: softwareassetmanagement
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/softwareassetmanagement-1.261116.0524.tgz
     version: 1.261116.0524
   - apiVersion: v2
     appVersion: 1.261110.0901
@@ -7101,16 +5435,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/softwareassetmanagementui.tgz
-    version: 1.261104.1116
-  - apiVersion: v2
-    appVersion: 1.261104.1116
-    created: "2026-12-03T09:21:27.114442595Z"
-    description: Generic Chart
-    digest: e84ffb404ba51984b16f1b6a344c9bc11d577e2ae547db141b254cd47a6e5b65
-    name: softwareassetmanagementui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/softwareassetmanagementui-1.261104.1116.tgz
     version: 1.261104.1116
   sparkanonymization:
   - apiVersion: v2
@@ -7143,16 +5467,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/sparkmongo.tgz
-    version: 1.260909.1127
-  - apiVersion: v2
-    appVersion: 1.260909.1127
-    created: "2026-12-03T09:21:27.11510529Z"
-    description: Generic Chart
-    digest: bc047a23d71dfc1d771a939d73df555aab87005ed6b4e6be9bc2e5c36196416f
-    name: sparkmongo
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/sparkmongo-1.260909.1127.tgz
     version: 1.260909.1127
   sparkmssql:
   - apiVersion: v2
@@ -7187,16 +5501,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/subscriptionoptimizer.tgz
     version: 1.261102.1137
-  - apiVersion: v2
-    appVersion: 1.261102.1137
-    created: "2026-12-03T09:21:27.116382181Z"
-    description: Generic Chart
-    digest: 1c239a47e2172cf46ab4a3c26e3818196d799536179ce9e3eccf4e917cdd5c7b
-    name: subscriptionoptimizer
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/subscriptionoptimizer-1.261102.1137.tgz
-    version: 1.261102.1137
   ticketingnotification:
   - apiVersion: v2
     appVersion: 1.261025.1012
@@ -7207,16 +5511,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/ticketingnotification.tgz
-    version: 1.261025.1012
-  - apiVersion: v2
-    appVersion: 1.261025.1012
-    created: "2026-12-03T09:21:27.116942392Z"
-    description: Generic Chart
-    digest: 6a9fa0a71bb42d94d6c035a08bfd716f4777db8a213f78294dd3e7ece1aeaa58
-    name: ticketingnotification
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/ticketingnotification-1.261025.1012.tgz
     version: 1.261025.1012
   traefik:
   - annotations:
@@ -7267,16 +5561,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/uiconfigurationservice.tgz
     version: 1.261110.0950
-  - apiVersion: v2
-    appVersion: 1.261110.0950
-    created: "2026-12-03T09:21:27.117581535Z"
-    description: Generic Chart
-    digest: 42a8514a8c6df73475b772ce6adce0ec334fcb7584dbf577275ed278095ea84e
-    name: uiconfigurationservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/uiconfigurationservice-1.261110.0950.tgz
-    version: 1.261110.0950
   uiconfigurationserviceui:
   - apiVersion: v2
     appVersion: 1.261110.0950
@@ -7287,16 +5571,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/uiconfigurationserviceui.tgz
-    version: 1.261110.0950
-  - apiVersion: v2
-    appVersion: 1.261110.0950
-    created: "2026-12-03T09:21:27.118172845Z"
-    description: Generic Chart
-    digest: 41bbd6b03022b570de17979696aecec9363d2e1ff92ee7e9f4f608e829fc2f08
-    name: uiconfigurationserviceui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/uiconfigurationserviceui-1.261110.0950.tgz
     version: 1.261110.0950
   usageservice:
   - apiVersion: v2
@@ -7309,16 +5583,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/usageservice.tgz
     version: 1.261025.1438
-  - apiVersion: v2
-    appVersion: 1.261025.1438
-    created: "2026-12-03T09:21:27.118757789Z"
-    description: Generic Chart
-    digest: d512cdeb683f3bfb16b2f8bb0af5e8e9a3478ab7bc712f3de474c7f71edb9c4e
-    name: usageservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/usageservice-1.261025.1438.tgz
-    version: 1.261025.1438
   usageui:
   - apiVersion: v2
     appVersion: 1.260925.0804
@@ -7330,16 +5594,6 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/usageui.tgz
     version: 1.260925.0804
-  - apiVersion: v2
-    appVersion: 1.260925.0804
-    created: "2026-12-03T09:21:27.119447675Z"
-    description: Generic Chart
-    digest: 6ff543f0d2d59909d001753eb07a6ee2d8770a463268213f4fe4788f2754753d
-    name: usageui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/usageui-1.260925.0804.tgz
-    version: 1.260925.0804
   useravailibility:
   - apiVersion: v2
     appVersion: 1.261106.1423
@@ -7350,16 +5604,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/useravailibility.tgz
-    version: 1.261106.1423
-  - apiVersion: v2
-    appVersion: 1.261106.1423
-    created: "2026-12-03T09:21:27.119982139Z"
-    description: Generic Chart
-    digest: bddd9e158eff5e7d682fe0a511f1ed0202df30fb34408abbfcd38f7b66478ee6
-    name: useravailibility
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/useravailibility-1.261106.1423.tgz
     version: 1.261106.1423
   usersandgroupsmigrationservice:
   - apiVersion: v2
@@ -7382,16 +5626,6 @@ entries:
     type: application
     urls:
     - https://openlm-helm.github.io/helmcharts/usersandgroupsservice.tgz
-    version: 1.261027.0857
-  - apiVersion: v2
-    appVersion: 1.261027.0857
-    created: "2026-12-03T09:21:27.120577293Z"
-    description: Generic Chart
-    digest: 5cede74dbbeea4b1304d129a7601ed860fcc7151318e339d9218970a2036b3dd
-    name: usersandgroupsservice
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/usersandgroupsservice-1.261027.0857.tgz
     version: 1.261027.0857
   usersandgroupsserviceui:
   - apiVersion: v2
@@ -7416,16 +5650,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/vlm.tgz
     version: 1.261105.1411
   - apiVersion: v2
-    appVersion: 1.261105.1411
-    created: "2026-12-03T09:21:27.12316605Z"
-    description: Generic Chart
-    digest: 72e58b6deb3536d4717296829d000144224472d929ac159d39b63663dc43ad85
-    name: vlm
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/vlm-1.261105.1411.tgz
-    version: 1.261105.1411
-  - apiVersion: v2
     appVersion: 1.261007.1442
     created: "2026-12-03T09:21:27.121305482Z"
     description: Generic Chart
@@ -7447,16 +5671,6 @@ entries:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.261030.1116
   - apiVersion: v2
-    appVersion: 1.261030.1116
-    created: "2026-12-03T09:21:27.12496376Z"
-    description: Generic Chart
-    digest: b00f262721954a6a808b64beba2c59e368542b50c91f2f04ba87a20fa831df1b
-    name: vlmui
-    type: application
-    urls:
-    - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261030.1116.tgz
-    version: 1.261030.1116
-  - apiVersion: v2
     appVersion: 1.261007.1442
     created: "2026-12-03T09:21:27.124313662Z"
     description: Generic Chart
@@ -7466,4 +5680,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-03T09:21:25.817675799Z"
+generated: "2026-12-03T09:27:27.32772562Z"
