@@ -5448,6 +5448,16 @@ entries:
     version: 1.261104.1116
   sparkanonymization:
   - apiVersion: v2
+    appVersion: 1.261203.1135
+    created: "2026-12-03T13:42:04.087716679Z"
+    description: Generic Chart
+    digest: 015d1f458cdbe6bca4e0bf88738e967dce7e9e128b8976997ede73421410df6c
+    name: sparkanonymization
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/sparkanonymization-1.261203.1135.tgz
+    version: 1.261203.1135
+  - apiVersion: v2
     appVersion: 1.260717.0645
     created: "2026-12-03T09:21:26.250624548Z"
     description: Generic Chart
@@ -5690,4 +5700,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-03T11:25:48.571723537Z"
+generated: "2026-12-03T13:42:04.086620323Z"
