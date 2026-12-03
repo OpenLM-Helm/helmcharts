@@ -50302,6 +50302,16 @@ entries:
     version: 1.260416.1453
   schemamigrationservice:
   - apiVersion: v2
+    appVersion: 1.261203.0650
+    created: "2026-12-03T07:18:52.310281145Z"
+    description: Generic Chart
+    digest: a4b3261de795bd57f643ac53b0b6d2a2f49e18b51626c64b718c0e39a806de05
+    name: schemamigrationservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/schemamigrationservice-1.261203.0650.tgz
+    version: 1.261203.0650
+  - apiVersion: v2
     appVersion: 1.261120.1028
     created: "2026-11-20T12:13:56.416624775Z"
     description: Generic Chart
@@ -52005,4 +52015,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/vlmui.tgz
     version: 1.250908.0817
-generated: "2026-12-02T19:34:55.898631218Z"
+generated: "2026-12-03T07:18:52.3096466Z"
