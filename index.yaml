@@ -573,6 +573,16 @@ entries:
     version: 1.261009.0812
   integrationui:
   - apiVersion: v2
+    appVersion: 1.261204.1453
+    created: "2026-12-07T08:41:11.41776231Z"
+    description: Generic Chart
+    digest: 56ef1e1114072181857c04b8a343806c0b88fd9d3f0f1080b18eeb4c17e40995
+    name: integrationui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/integrationui-1.261204.1453.tgz
+    version: 1.261204.1453
+  - apiVersion: v2
     appVersion: 1.261203.1059
     created: "2026-12-03T11:25:48.573768119Z"
     description: Generic Chart
@@ -6189,4 +6199,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-04T15:49:31.566247564Z"
+generated: "2026-12-07T08:41:11.416893865Z"
