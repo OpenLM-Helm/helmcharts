@@ -1009,7 +1009,7 @@ entries:
   openlm-apigateway:
   - apiVersion: v2
     appVersion: 4.1.0
-    created: "2026-12-08T00:00:00.000000000Z"
+    created: "2026-12-08T00:00:00Z"
     dependencies:
     - name: tyk-oss
       repository: https://helm.tyk.io/public/helm/charts/
@@ -6595,6 +6595,16 @@ entries:
     version: 3.6.8
   uiconfigurationservice:
   - apiVersion: v2
+    appVersion: 1.261130.1418
+    created: "2026-12-09T10:34:49.295571122Z"
+    description: Generic Chart
+    digest: 3c9bdf92a9933c259c80683fba3ea6d06573466dc13759758161fceffa5f4762
+    name: uiconfigurationservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/uiconfigurationservice-1.261130.1418.tgz
+    version: 1.261130.1418
+  - apiVersion: v2
     appVersion: 1.261110.0950
     created: "2026-12-03T09:21:26.272747418Z"
     description: Generic Chart
@@ -6723,4 +6733,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-07T17:33:47.138216433Z"
+generated: "2026-12-09T10:34:49.294677379Z"
