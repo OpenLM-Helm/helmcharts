@@ -601,6 +601,16 @@ entries:
     version: 1.261022.1315
   identitydiscovery:
   - apiVersion: v2
+    appVersion: 1.261130.1358
+    created: "2026-12-09T14:31:53.247093585Z"
+    description: Generic Chart
+    digest: 68ec1554f483e52dc81085f55f2fbe1dd333d68a6e10e575a47639a777d172d1
+    name: identitydiscovery
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/identitydiscovery-1.261130.1358.tgz
+    version: 1.261130.1358
+  - apiVersion: v2
     appVersion: 1.261022.1315
     created: "2026-12-03T09:21:25.854125084Z"
     description: Generic Chart
@@ -7297,4 +7307,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-09T14:30:32.532157884Z"
+generated: "2026-12-09T14:31:53.245940745Z"
