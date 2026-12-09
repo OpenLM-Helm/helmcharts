@@ -6512,6 +6512,16 @@ entries:
     version: 1.260717.0645
   sparkmongo:
   - apiVersion: v2
+    appVersion: 1.261209.1136
+    created: "2026-12-09T12:13:17.725816226Z"
+    description: Generic Chart
+    digest: 82686cedfa09754c0a168dfbe1e585958263bb818ffde7d87703861678b7b210
+    name: sparkmongo
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/sparkmongo-1.261209.1136.tgz
+    version: 1.261209.1136
+  - apiVersion: v2
     appVersion: 1.261102.1150
     created: "2026-12-03T09:21:27.115901931Z"
     description: Generic Chart
@@ -6753,4 +6763,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-09T11:47:18.787259331Z"
+generated: "2026-12-09T12:13:17.724748035Z"
