@@ -6810,6 +6810,16 @@ entries:
     version: 1.261125.1347
   routerapi:
   - apiVersion: v2
+    appVersion: 1.261211.1059
+    created: "2026-12-11T15:08:27.88879812Z"
+    description: Generic Chart
+    digest: 7758677618d34ace07fd2e25b6c86e2115df50d787e4b60f6de18dff06b0597c
+    name: routerapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/routerapi-1.261211.1059.tgz
+    version: 1.261211.1059
+  - apiVersion: v2
     appVersion: 1.261123.0724
     created: "2026-12-03T09:21:26.240059206Z"
     description: Generic Chart
@@ -7357,4 +7367,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-11T15:08:10.653191864Z"
+generated: "2026-12-11T15:08:27.887932666Z"
