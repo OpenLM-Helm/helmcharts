@@ -6843,6 +6843,16 @@ entries:
     version: 1.260803.0810
   routerui:
   - apiVersion: v2
+    appVersion: 1.261211.1051
+    created: "2026-12-11T15:08:10.654129Z"
+    description: Generic Chart
+    digest: 506740a7af24fd7db907533c89ccbf044b0d33f84ce9c77e9c70a05c064ad85b
+    name: routerui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/routerui-1.261211.1051.tgz
+    version: 1.261211.1051
+  - apiVersion: v2
     appVersion: 1.261123.1015
     created: "2026-12-03T09:21:26.241634619Z"
     description: Generic Chart
@@ -7347,4 +7357,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-09T14:53:24.4126642Z"
+generated: "2026-12-11T15:08:10.653191864Z"
