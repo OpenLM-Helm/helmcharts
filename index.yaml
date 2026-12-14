@@ -172,6 +172,17 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/auditserviceui.tgz
     version: 1.261030.1116
+  automation:
+  - apiVersion: v2
+    appVersion: 1.261214.0941
+    created: "2026-12-14T12:11:21.373632233Z"
+    description: Generic Chart
+    digest: 7e5c295aa6e5756115c149d847506fc9b26806d6b7770b4d1d7174e95608a0ec
+    name: automation
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/automation-1.261214.0941.tgz
+    version: 1.261214.0941
   brokerhub:
   - apiVersion: v2
     appVersion: 1.261124.1139
@@ -7367,4 +7378,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-11T15:08:27.887932666Z"
+generated: "2026-12-14T12:11:21.37285449Z"
