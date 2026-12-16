@@ -1232,6 +1232,16 @@ entries:
     version: 26.123.920
   openlm-gateway:
   - apiVersion: v2
+    appVersion: 1.261216.0842
+    created: "2026-12-16T20:00:07.952420181Z"
+    description: Generic Chart
+    digest: 554f1bd16e391f44ade94f1c3a7f2c53895e96a22996909634c479c4c32d3c43
+    name: openlm-gateway
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/openlm-gateway-1.261216.0842.tgz
+    version: 1.261216.0842
+  - apiVersion: v2
     appVersion: 1.261012.0600
     created: "2026-12-03T09:21:25.97086256Z"
     description: Generic Chart
@@ -7389,4 +7399,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-14T12:14:12.153047902Z"
+generated: "2026-12-16T20:00:07.951755862Z"
