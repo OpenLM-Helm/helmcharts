@@ -1131,18 +1131,18 @@ entries:
   openlm-apigateway:
   - apiVersion: v2
     appVersion: 4.1.0
-    created: "2026-12-09T00:00:00Z"
+    created: "2026-12-16T20:30:14.848125571Z"
     dependencies:
     - name: tyk-oss
       repository: https://helm.tyk.io/public/helm/charts/
       version: 4.1.0
     description: OpenLM API Gateway (Tyk OSS) with the gateway bootstrapper that loads
       the OpenLM API definitions
-    digest: acc3069b263bf50ad72ed5f2ae129dff76208c2defd451655e3f939971c112ee
+    digest: 8264d68a300ce4a32cbeb994b987b28e1797c33ee0c593eed3c6bad33803d99c
     name: openlm-apigateway
     type: application
     urls:
-    - https://openlm-helm.github.io/helmcharts/openlm-apigateway-1.0.1.tgz
+    - https://openlm-helm.github.io/helmcharts/versions/openlm-gateway-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v2
     appVersion: 4.1.0
@@ -7399,4 +7399,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-16T20:00:07.951755862Z"
+generated: "2026-12-16T20:30:14.84087682Z"
