@@ -519,6 +519,16 @@ entries:
     - https://openlm-helm.github.io/helmcharts/versions/disposabletokens-1.261130.0953.tgz
     version: 1.261130.0953
   - apiVersion: v2
+    appVersion: 1.261124.1353
+    created: "2026-12-17T18:22:55.673266834Z"
+    description: Generic Chart
+    digest: 541135e3de0e07c508de37c391e5468b9f991b6de2fb9de9e7787c5213dc10a5
+    name: disposabletokens
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/disposabletokens-1.261124.1353.tgz
+    version: 1.261124.1353
+  - apiVersion: v2
     appVersion: 1.261022.1319
     created: "2026-12-03T09:21:25.842977235Z"
     description: Generic Chart
@@ -7653,4 +7663,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:20:51.837105091Z"
+generated: "2026-12-17T18:22:55.672432894Z"
