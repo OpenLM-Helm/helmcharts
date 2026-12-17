@@ -319,6 +319,16 @@ entries:
     version: 1.261028.0658
   catalogenrichment:
   - apiVersion: v2
+    appVersion: 1.261210.1127
+    created: "2026-12-17T18:20:51.83790523Z"
+    description: Generic Chart
+    digest: cec7814889f3093e2f1702ec35c65ac21ab047544ff5feb2b819c6dafd3b0f20
+    name: catalogenrichment
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/catalogenrichment-1.261210.1127.tgz
+    version: 1.261210.1127
+  - apiVersion: v2
     appVersion: 1.260923.1205
     created: "2026-12-03T09:21:25.833439185Z"
     description: Generic Chart
@@ -7643,4 +7653,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:18:50.566390969Z"
+generated: "2026-12-17T18:20:51.837105091Z"
