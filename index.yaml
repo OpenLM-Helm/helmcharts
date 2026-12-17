@@ -172,6 +172,16 @@ entries:
     version: 1.261121.0230
   auditservice:
   - apiVersion: v2
+    appVersion: 1.261217.0753
+    created: "2026-12-17T15:20:54.022329231Z"
+    description: Generic Chart
+    digest: b4d7adb5a12a78ee7900de244e8f08ac4dabc3c11e87ba240708e16c086ef06e
+    name: auditservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/auditservice-1.261217.0753.tgz
+    version: 1.261217.0753
+  - apiVersion: v2
     appVersion: 1.261105.0952
     created: "2026-12-03T09:21:25.828846532Z"
     description: Generic Chart
@@ -7603,4 +7613,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:42:20.967645327Z"
+generated: "2026-12-17T15:20:54.021537462Z"
