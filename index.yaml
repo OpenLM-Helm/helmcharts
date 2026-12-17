@@ -246,6 +246,16 @@ entries:
     version: 1.261214.0941
   brokerhub:
   - apiVersion: v2
+    appVersion: 1.261125.1234
+    created: "2026-12-17T18:18:50.567519088Z"
+    description: Generic Chart
+    digest: 7f9fac34594b71fe99ff7951f3717581572a7880edf31f8e5368c19f6a3dba74
+    name: brokerhub
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/brokerhub-1.261125.1234.tgz
+    version: 1.261125.1234
+  - apiVersion: v2
     appVersion: 1.261124.1139
     created: "2026-12-03T09:21:25.830801117Z"
     description: Generic Chart
@@ -7633,4 +7643,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:16:30.742045642Z"
+generated: "2026-12-17T18:18:50.566390969Z"
