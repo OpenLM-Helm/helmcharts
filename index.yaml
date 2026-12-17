@@ -7221,6 +7221,16 @@ entries:
     version: 1.261116.0602
   samcatalogui:
   - apiVersion: v2
+    appVersion: 1.261216.1513
+    created: "2026-12-17T18:56:01.120057045Z"
+    description: Generic Chart
+    digest: 8929834f3063549a353249942be368e45834c6b1924ed41fdf338bb45adbb8ab
+    name: samcatalogui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/samcatalogui-1.261216.1513.tgz
+    version: 1.261216.1513
+  - apiVersion: v2
     appVersion: 1.261116.1232
     created: "2026-12-03T09:21:26.242750396Z"
     description: Generic Chart
@@ -7733,4 +7743,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:37:30.110633621Z"
+generated: "2026-12-17T18:56:01.119293637Z"
