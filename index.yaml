@@ -861,6 +861,16 @@ entries:
     version: 1.260928.0803
   licenseallocationsui:
   - apiVersion: v2
+    appVersion: 1.261204.1202
+    created: "2026-12-17T14:13:23.622231782Z"
+    description: Generic Chart
+    digest: 8563b518fd5a4ac8f0d324c7220dabcac6f8fae22b7e6803a9dba110dea3dd07
+    name: licenseallocationsui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licenseallocationsui-1.261204.1202.tgz
+    version: 1.261204.1202
+  - apiVersion: v2
     appVersion: 1.261009.0654
     created: "2026-12-03T09:21:25.85984696Z"
     description: Generic Chart
@@ -7473,4 +7483,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:12:44.956301842Z"
+generated: "2026-12-17T14:13:23.62102971Z"
