@@ -7533,6 +7533,16 @@ entries:
     version: 1.260909.1127
   sparkmssql:
   - apiVersion: v2
+    appVersion: 1.261208.0753
+    created: "2026-12-17T19:10:37.275990865Z"
+    description: Generic Chart
+    digest: 68de25355ba76c87129004e0937251a8052f01d1325debeb4a334a6530011469
+    name: sparkmssql
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/sparkmssql-1.261208.0753.tgz
+    version: 1.261208.0753
+  - apiVersion: v2
     appVersion: 1.260819.1220
     created: "2026-12-03T09:21:26.252230079Z"
     description: Generic Chart
@@ -7773,4 +7783,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T19:03:20.792552524Z"
+generated: "2026-12-17T19:10:37.275132564Z"
