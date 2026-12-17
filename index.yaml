@@ -839,6 +839,16 @@ entries:
     version: 1.260514.1225
   licenseaccesscontrol:
   - apiVersion: v2
+    appVersion: 1.261208.1310
+    created: "2026-12-17T14:42:20.968553138Z"
+    description: Generic Chart
+    digest: 926f75238e82986dc639386c94106823a9e0a2f8f2acfc4a5d54e48a77af59d4
+    name: licenseaccesscontrol
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licenseaccesscontrol-1.261208.1310.tgz
+    version: 1.261208.1310
+  - apiVersion: v2
     appVersion: 1.261110.1247
     created: "2026-12-03T09:21:25.858399905Z"
     description: Generic Chart
@@ -7593,4 +7603,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:29:10.47663549Z"
+generated: "2026-12-17T14:42:20.967645327Z"
