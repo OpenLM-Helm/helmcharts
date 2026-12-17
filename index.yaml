@@ -7105,6 +7105,16 @@ entries:
     version: 1.261124.1014
   resourcetrackingui:
   - apiVersion: v2
+    appVersion: 1.261214.0941
+    created: "2026-12-17T18:37:30.111504999Z"
+    description: Generic Chart
+    digest: 75d486795714c9262cebefe354d4938bb3971e2d701645eb1d58a4a6d3b80b13
+    name: resourcetrackingui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/resourcetrackingui-1.261214.0941.tgz
+    version: 1.261214.0941
+  - apiVersion: v2
     appVersion: 1.261125.1347
     created: "2026-12-03T09:21:26.23947736Z"
     description: Generic Chart
@@ -7723,4 +7733,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:35:39.706736229Z"
+generated: "2026-12-17T18:37:30.110633621Z"
