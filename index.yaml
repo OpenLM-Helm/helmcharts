@@ -1251,6 +1251,20 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/openlm-gateway.tgz
     version: 1.261012.0600
+  - apiVersion: v2
+    appVersion: 4.1.0
+    created: "2026-12-17T03:22:48.040593807Z"
+    dependencies:
+    - name: tyk-oss
+      repository: https://helm.tyk.io/public/helm/charts/
+      version: 4.1.0
+    description: A Helm chart for Kubernetes
+    digest: a8e0b6cfc8018c8022f4ae802fbadb52a012550a9018e5598060b5f33dccf688
+    name: openlm-gateway
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/openlm-gateway-1.0.1.tgz
+    version: 1.0.1
   openlm-logging-config-generic:
   - apiVersion: v2
     appVersion: 25.115.900
@@ -7399,4 +7413,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-16T20:30:14.84087682Z"
+generated: "2026-12-17T03:22:48.032818562Z"
