@@ -566,6 +566,16 @@ entries:
     version: 1.261025.1012
   enduserservices:
   - apiVersion: v2
+    appVersion: 1.261207.1209
+    created: "2026-12-17T14:10:20.428083313Z"
+    description: Generic Chart
+    digest: 4fb30f4d129618325368997e1070f22e312b57e49f9e5b7779ef4ea52495191f
+    name: enduserservices
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/enduserservices-1.261207.1209.tgz
+    version: 1.261207.1209
+  - apiVersion: v2
     appVersion: 1.261102.1138
     created: "2026-12-03T09:21:25.848927454Z"
     description: Generic Chart
@@ -7443,4 +7453,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:07:29.982094089Z"
+generated: "2026-12-17T14:10:20.427169329Z"
