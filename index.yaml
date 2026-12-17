@@ -1095,6 +1095,16 @@ entries:
     version: 1.261025.1009
   navigationservice:
   - apiVersion: v2
+    appVersion: 1.261209.1438
+    created: "2026-12-17T14:18:04.356156747Z"
+    description: Generic Chart
+    digest: 0ed1fcc2b6b168e3905863094ac2bf5b25b61a5159ec00de3936e5fe27101db6
+    name: navigationservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/navigationservice-1.261209.1438.tgz
+    version: 1.261209.1438
+  - apiVersion: v2
     appVersion: 1.261209.1039
     created: "2026-12-09T11:47:18.788268785Z"
     description: Generic Chart
@@ -7503,4 +7513,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:15:51.261696251Z"
+generated: "2026-12-17T14:18:04.355311935Z"
