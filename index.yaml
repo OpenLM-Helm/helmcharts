@@ -7565,6 +7565,16 @@ entries:
     version: 1.260902.0959
   subscriptionoptimizer:
   - apiVersion: v2
+    appVersion: 1.261207.1209
+    created: "2026-12-17T19:13:00.172295479Z"
+    description: Generic Chart
+    digest: bb90a3cac525544697195813ba5ae87903fb0c027e5d24060398ec7c3a498670
+    name: subscriptionoptimizer
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/subscriptionoptimizer-1.261207.1209.tgz
+    version: 1.261207.1209
+  - apiVersion: v2
     appVersion: 1.261102.1137
     created: "2026-12-03T09:21:26.253692934Z"
     description: Generic Chart
@@ -7783,4 +7793,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T19:10:37.275132564Z"
+generated: "2026-12-17T19:13:00.171534639Z"
