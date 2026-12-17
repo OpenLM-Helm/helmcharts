@@ -6839,6 +6839,16 @@ entries:
     version: 1.261110.1450
   personaldashboard:
   - apiVersion: v2
+    appVersion: 1.261207.1210
+    created: "2026-12-17T18:33:03.223072563Z"
+    description: Generic Chart
+    digest: f6d1191fc09ee0c1a15f21d7be8fcc291112b9fb5a7858732190c6bc5ff348e7
+    name: personaldashboard
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/personaldashboard-1.261207.1210.tgz
+    version: 1.261207.1210
+  - apiVersion: v2
     appVersion: 1.261102.1138
     created: "2026-12-03T09:21:26.226028688Z"
     description: Generic Chart
@@ -7703,4 +7713,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T18:31:07.442923443Z"
+generated: "2026-12-17T18:33:03.222117971Z"
