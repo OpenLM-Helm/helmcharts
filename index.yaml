@@ -618,6 +618,16 @@ entries:
     version: 1.261022.1313
   flexlmcompare:
   - apiVersion: v2
+    appVersion: 1.261115.1748
+    created: "2026-12-17T14:12:44.957238562Z"
+    description: Generic Chart
+    digest: 4e593ab6bad3308db520e2269aa42c1592fed41024e00cfd1d09cf6bbfe3cbae
+    name: flexlmcompare
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/flexlmcompare-1.261115.1748.tgz
+    version: 1.261115.1748
+  - apiVersion: v2
     appVersion: 1.261022.1218
     created: "2026-12-03T09:21:25.850605756Z"
     description: Generic Chart
@@ -7463,4 +7473,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:11:03.820259358Z"
+generated: "2026-12-17T14:12:44.956301842Z"
