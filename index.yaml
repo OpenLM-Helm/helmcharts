@@ -417,6 +417,16 @@ entries:
     - https://openlm-helm.github.io/helmcharts/versions/denialservice-1.261130.0953.tgz
     version: 1.261130.0953
   - apiVersion: v2
+    appVersion: 1.261129.0919
+    created: "2026-12-17T14:07:29.982871556Z"
+    description: Generic Chart
+    digest: 3ebcba7a9880244b3cf194fcd26c38e0b5a5f7b10705ac510cf685bf5e37e13d
+    name: denialservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/denialservice-1.261129.0919.tgz
+    version: 1.261129.0919
+  - apiVersion: v2
     appVersion: 1.261025.1438
     created: "2026-12-03T09:21:25.841321447Z"
     description: Generic Chart
@@ -7433,4 +7443,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T14:04:15.935560888Z"
+generated: "2026-12-17T14:07:29.982094089Z"
