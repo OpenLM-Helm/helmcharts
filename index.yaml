@@ -6860,6 +6860,16 @@ entries:
     version: 1.261102.1138
   platformhealth:
   - apiVersion: v2
+    appVersion: 1.261218.1235
+    created: "2026-12-18T13:51:41.313146675Z"
+    description: Generic Chart
+    digest: e49e9f128e6d73373c07de2b192eb4d76180f61f51fb5ea4f6234e7ef9efa1cc
+    name: platformhealth
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/platformhealth-1.261218.1235.tgz
+    version: 1.261218.1235
+  - apiVersion: v2
     appVersion: 1.260820.1429
     created: "2026-12-03T09:21:26.226709411Z"
     description: Generic Chart
@@ -7813,4 +7823,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-17T19:35:32.471189628Z"
+generated: "2026-12-18T13:51:41.312353466Z"
