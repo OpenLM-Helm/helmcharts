@@ -1302,6 +1302,16 @@ entries:
     version: 1.260925.0802
   licopsconfiguration:
   - apiVersion: v2
+    appVersion: 1.261221.0913
+    created: "2026-12-23T18:03:41.027111061Z"
+    description: Generic Chart
+    digest: 18ef82fafdd929a74d76e934027bc2eda3e88efe9066856c00d297f2a86e8f09
+    name: licopsconfiguration
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licopsconfiguration-1.261221.0913.tgz
+    version: 1.261221.0913
+  - apiVersion: v2
     appVersion: 1.261123.0724
     created: "2026-12-03T09:21:25.867678994Z"
     description: Generic Chart
@@ -8063,4 +8073,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:02:34.99018195Z"
+generated: "2026-12-23T18:03:41.02617679Z"
