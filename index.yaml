@@ -1118,6 +1118,16 @@ entries:
     version: 1.261102.1137
   licensemanager:
   - apiVersion: v2
+    appVersion: 1.261221.0919
+    created: "2026-12-23T17:21:45.867906464Z"
+    description: Generic Chart
+    digest: 203693cb3a4223e17a0fe1aa767dc4d5e2427e8bdb6d88189dcb1e3def7cbfce
+    name: licensemanager
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licensemanager-1.261221.0919.tgz
+    version: 1.261221.0919
+  - apiVersion: v2
     appVersion: 1.261123.1531
     created: "2026-12-03T09:21:25.864673432Z"
     description: Generic Chart
@@ -7923,4 +7933,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:19:10.69757045Z"
+generated: "2026-12-23T17:21:45.867152221Z"
