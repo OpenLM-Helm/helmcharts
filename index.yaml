@@ -1105,6 +1105,16 @@ entries:
     version: 1.260824.0831
   licensefilesmanagement:
   - apiVersion: v2
+    appVersion: 1.261209.1008
+    created: "2026-12-23T17:51:22.505426902Z"
+    description: Generic Chart
+    digest: 6f3950e9538163019c1124b04868304368110e6e95d98e941871ba25ff862964
+    name: licensefilesmanagement
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licensefilesmanagement-1.261209.1008.tgz
+    version: 1.261209.1008
+  - apiVersion: v2
     appVersion: 1.261207.1144
     created: "2026-12-17T14:15:51.262680966Z"
     description: Generic Chart
@@ -8023,4 +8033,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:48:33.665408744Z"
+generated: "2026-12-23T17:51:22.504542247Z"
