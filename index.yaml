@@ -424,6 +424,16 @@ entries:
     version: 1.261008.1125
   dashboardapi:
   - apiVersion: v2
+    appVersion: 1.261223.0908
+    created: "2026-12-23T17:15:16.816305871Z"
+    description: Generic Chart
+    digest: 4234511c2d315f8d328969ee30d253a8615b047cc82e6b9bc58ac6938c0fac93
+    name: dashboardapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/dashboardapi-1.261223.0908.tgz
+    version: 1.261223.0908
+  - apiVersion: v2
     appVersion: 1.261116.0718
     created: "2026-12-03T09:21:25.839300541Z"
     description: Generic Chart
@@ -7883,4 +7893,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T12:59:44.881503916Z"
+generated: "2026-12-23T17:15:16.814860508Z"
