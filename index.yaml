@@ -7717,6 +7717,16 @@ entries:
     version: 1.261110.0950
   usageservice:
   - apiVersion: v2
+    appVersion: 1.261220.0700
+    created: "2026-12-23T12:02:22.67660126Z"
+    description: Generic Chart
+    digest: 8fe65c2d68b158a014f7081e36404233292d1a697f6514f24876ab1be484a576
+    name: usageservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/usageservice-1.261220.0700.tgz
+    version: 1.261220.0700
+  - apiVersion: v2
     appVersion: 1.261208.0230
     created: "2026-12-09T14:25:08.365032522Z"
     description: Generic Chart
@@ -7853,4 +7863,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-22T06:57:40.033915393Z"
+generated: "2026-12-23T12:02:22.675629461Z"
