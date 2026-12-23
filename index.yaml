@@ -54,6 +54,16 @@ entries:
     version: 1.261102.1137
   agentshub:
   - apiVersion: v2
+    appVersion: 1.261218.0940
+    created: "2026-12-23T17:22:22.43622939Z"
+    description: Generic Chart
+    digest: daf9ab1f2845bd88068ea51dab6a8db1457b0ca704431308ac693fa8fc7a4745
+    name: agentshub
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/agentshub-1.261218.0940.tgz
+    version: 1.261218.0940
+  - apiVersion: v2
     appVersion: 1.261207.1210
     created: "2026-12-17T14:01:00.303151605Z"
     description: Generic Chart
@@ -7933,4 +7943,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:21:45.867152221Z"
+generated: "2026-12-23T17:22:22.435380028Z"
