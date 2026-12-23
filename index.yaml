@@ -159,6 +159,16 @@ entries:
     version: 1.261022.1313
   allocationservice:
   - apiVersion: v2
+    appVersion: 1.261220.0850
+    created: "2026-12-23T18:33:08.428424243Z"
+    description: Generic Chart
+    digest: 5b19fcc2914755f65d61ec3279f9f6ce04c5b11e7701a2426690d69319e50bf7
+    name: allocationservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/allocationservice-1.261220.0850.tgz
+    version: 1.261220.0850
+  - apiVersion: v2
     appVersion: 1.261208.0230
     created: "2026-12-09T14:49:13.32581792Z"
     description: Generic Chart
@@ -8173,4 +8183,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:31:12.558492456Z"
+generated: "2026-12-23T18:33:08.427528491Z"
