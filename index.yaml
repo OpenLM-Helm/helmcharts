@@ -7779,6 +7779,16 @@ entries:
     version: 1.260925.0804
   useravailibility:
   - apiVersion: v2
+    appVersion: 1.261220.1102
+    created: "2026-12-23T12:28:03.781468675Z"
+    description: Generic Chart
+    digest: 22d9368c862fc7930a7512b217fdd1b6c6861ec6b65a8cd9c051ade49d5e2040
+    name: useravailibility
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/useravailibility-1.261220.1102.tgz
+    version: 1.261220.1102
+  - apiVersion: v2
     appVersion: 1.261106.1423
     created: "2026-12-03T09:21:26.275045215Z"
     description: Generic Chart
@@ -7863,4 +7873,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T12:02:22.675629461Z"
+generated: "2026-12-23T12:28:03.780728531Z"
