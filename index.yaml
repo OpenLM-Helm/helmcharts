@@ -7685,6 +7685,16 @@ entries:
     version: 3.6.8
   uiconfigurationservice:
   - apiVersion: v2
+    appVersion: 1.261223.1009
+    created: "2026-12-23T12:59:44.88233833Z"
+    description: Generic Chart
+    digest: 84c8d91e719aebcd445defa1345514777f96864070866646e462abdf703c2699
+    name: uiconfigurationservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/uiconfigurationservice-1.261223.1009.tgz
+    version: 1.261223.1009
+  - apiVersion: v2
     appVersion: 1.261130.1418
     created: "2026-12-09T10:34:49.295571122Z"
     description: Generic Chart
@@ -7873,4 +7883,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T12:28:03.780728531Z"
+generated: "2026-12-23T12:59:44.881503916Z"
