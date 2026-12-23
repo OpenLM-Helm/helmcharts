@@ -683,6 +683,16 @@ entries:
     version: 1.261106.1151
   dss:
   - apiVersion: v2
+    appVersion: 1.261220.1101
+    created: "2026-12-23T18:30:56.277332318Z"
+    description: Generic Chart
+    digest: db117d451fc8612d6d38ceb2480d935ad3da97d87b15517fb7a51d5276e87ee5
+    name: dss
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/dss-1.261220.1101.tgz
+    version: 1.261220.1101
+  - apiVersion: v2
     appVersion: 1.261112.1713
     created: "2026-12-03T09:21:25.845655282Z"
     description: Generic Chart
@@ -8153,4 +8163,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:28:49.344581019Z"
+generated: "2026-12-23T18:30:56.27638971Z"
