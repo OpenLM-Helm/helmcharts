@@ -7033,6 +7033,16 @@ entries:
     version: 1.261111.1037
   productservice:
   - apiVersion: v2
+    appVersion: 1.261222.1133
+    created: "2026-12-23T17:48:20.336678787Z"
+    description: Generic Chart
+    digest: 7898d1c057e2b08d0ffc011e24d42c3f5b848e9179625145f14a32576747f24a
+    name: productservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/productservice-1.261222.1133.tgz
+    version: 1.261222.1133
+  - apiVersion: v2
     appVersion: 1.261104.1233
     created: "2026-12-03T09:21:26.229545963Z"
     description: Generic Chart
@@ -8003,4 +8013,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:46:13.689390481Z"
+generated: "2026-12-23T17:48:20.335890879Z"
