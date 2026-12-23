@@ -7926,6 +7926,16 @@ entries:
     version: 1.261102.1137
   ticketingnotification:
   - apiVersion: v2
+    appVersion: 1.261221.0829
+    created: "2026-12-23T18:35:31.700006844Z"
+    description: Generic Chart
+    digest: 65513bb8bf46da371ba23cf8071f362b08627b814038122272482a313a5da799
+    name: ticketingnotification
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/ticketingnotification-1.261221.0829.tgz
+    version: 1.261221.0829
+  - apiVersion: v2
     appVersion: 1.261025.1012
     created: "2026-12-03T09:21:26.254324917Z"
     description: Generic Chart
@@ -8193,4 +8203,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:33:40.19975645Z"
+generated: "2026-12-23T18:35:31.699121543Z"
