@@ -882,6 +882,16 @@ entries:
     version: 1.261028.1608
   identityapi:
   - apiVersion: v2
+    appVersion: 1.261221.1351
+    created: "2026-12-23T18:05:39.114069674Z"
+    description: Generic Chart
+    digest: b0a1b2545b5fe5ae6f7ddcce22f0ef67e8cdae38aa5de21c44c4dcff7c88c9c1
+    name: identityapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/identityapi-1.261221.1351.tgz
+    version: 1.261221.1351
+  - apiVersion: v2
     appVersion: 1.261126.0824
     created: "2026-12-17T18:26:41.48341954Z"
     description: Generic Chart
@@ -8073,4 +8083,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:03:41.02617679Z"
+generated: "2026-12-23T18:05:39.113254534Z"
