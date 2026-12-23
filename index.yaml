@@ -695,6 +695,16 @@ entries:
     version: 1.260929.0931
   emailnotification:
   - apiVersion: v2
+    appVersion: 1.261221.0828
+    created: "2026-12-23T17:48:33.666180642Z"
+    description: Generic Chart
+    digest: e5710cb1843b1ebf933b07cc1e8616c747b8cafa2e42b7cd6cf5e3dba1df244a
+    name: emailnotification
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/emailnotification-1.261221.0828.tgz
+    version: 1.261221.0828
+  - apiVersion: v2
     appVersion: 1.261025.1012
     created: "2026-12-03T09:21:25.848038939Z"
     description: Generic Chart
@@ -8013,4 +8023,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:48:20.335890879Z"
+generated: "2026-12-23T17:48:33.665408744Z"
