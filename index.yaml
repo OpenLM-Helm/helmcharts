@@ -360,6 +360,16 @@ entries:
     version: 1.260923.1205
   cloudbroker:
   - apiVersion: v2
+    appVersion: 1.261222.0726
+    created: "2026-12-23T17:19:10.698480002Z"
+    description: Generic Chart
+    digest: ab02a88f0e34aa2d141b8c022e92c96350bd4c7ef6fe5f13896b6e7f34a1cd68
+    name: cloudbroker
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/cloudbroker-1.261222.0726.tgz
+    version: 1.261222.0726
+  - apiVersion: v2
     appVersion: 1.261103.0719
     created: "2026-12-03T09:21:26.294471846Z"
     description: Generic Chart
@@ -7913,4 +7923,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:17:47.069775975Z"
+generated: "2026-12-23T17:19:10.69757045Z"
