@@ -1497,6 +1497,16 @@ entries:
     version: 1.261105.1345
   notificationgateway:
   - apiVersion: v2
+    appVersion: 1.261221.1024
+    created: "2026-12-23T18:28:49.345374789Z"
+    description: Generic Chart
+    digest: 653d84c88a3d6cd748e1074635ee7005051c56b4d6566c96c7fab58969b4fabf
+    name: notificationgateway
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/notificationgateway-1.261221.1024.tgz
+    version: 1.261221.1024
+  - apiVersion: v2
     appVersion: 1.261025.1012
     created: "2026-12-03T09:21:25.936285462Z"
     description: Generic Chart
@@ -8143,4 +8153,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:28:15.074443606Z"
+generated: "2026-12-23T18:28:49.344581019Z"
