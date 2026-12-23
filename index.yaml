@@ -7527,6 +7527,16 @@ entries:
     version: 1.261111.0712
   servicenowemintegration:
   - apiVersion: v2
+    appVersion: 1.261220.0849
+    created: "2026-12-23T17:43:27.12859834Z"
+    description: Generic Chart
+    digest: be4128c2fc229ae9bdbcd6e57340ec03a767a55e23c45496102cf43b14a84f6e
+    name: servicenowemintegration
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/servicenowemintegration-1.261220.0849.tgz
+    version: 1.261220.0849
+  - apiVersion: v2
     appVersion: 1.261105.1050
     created: "2026-12-17T14:26:26.27950148Z"
     description: Generic Chart
@@ -7973,4 +7983,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:38:39.782777407Z"
+generated: "2026-12-23T17:43:27.12773782Z"
