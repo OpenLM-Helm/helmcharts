@@ -1072,6 +1072,16 @@ entries:
     version: 1.260925.0804
   licenseautomationtool:
   - apiVersion: v2
+    appVersion: 1.261210.1346
+    created: "2026-12-23T18:00:11.795229872Z"
+    description: Generic Chart
+    digest: a210005f5104a64332e6b25d154b810474e7f21421cc3f913554595bea403507
+    name: licenseautomationtool
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licenseautomationtool-1.261210.1346.tgz
+    version: 1.261210.1346
+  - apiVersion: v2
     appVersion: 1.261104.0904
     created: "2026-12-03T09:21:25.860670073Z"
     description: Generic Chart
@@ -8033,4 +8043,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:51:22.504542247Z"
+generated: "2026-12-23T18:00:11.793826193Z"
