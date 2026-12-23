@@ -8093,6 +8093,16 @@ entries:
     version: 1.261028.1116
   vlm:
   - apiVersion: v2
+    appVersion: 1.261220.1102
+    created: "2026-12-23T18:28:15.075262876Z"
+    description: Generic Chart
+    digest: ce4dacda7b87e63ce4763f4ba966a1331fed66fc2995b82448026c5a4ab2b331
+    name: vlm
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/vlm-1.261220.1102.tgz
+    version: 1.261220.1102
+  - apiVersion: v2
     appVersion: 1.261105.1411
     created: "2026-12-03T09:21:26.27732105Z"
     description: Generic Chart
@@ -8133,4 +8143,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:25:55.675613432Z"
+generated: "2026-12-23T18:28:15.074443606Z"
