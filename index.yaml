@@ -422,6 +422,16 @@ entries:
     version: 1.261027.1208
   complianceservice:
   - apiVersion: v2
+    appVersion: 1.261209.1040
+    created: "2026-12-23T18:02:34.99094275Z"
+    description: Generic Chart
+    digest: 04e21ef8de21a9466c9099996cdcd6cb1da786ed4e161123949142fd53d3b6de
+    name: complianceservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/complianceservice-1.261209.1040.tgz
+    version: 1.261209.1040
+  - apiVersion: v2
     appVersion: 1.261104.1233
     created: "2026-12-03T09:21:25.83793347Z"
     description: Generic Chart
@@ -8053,4 +8063,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:01:31.372446261Z"
+generated: "2026-12-23T18:02:34.99018195Z"
