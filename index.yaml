@@ -6985,6 +6985,16 @@ entries:
     version: 1.260922.1302
   projectsserviceapi:
   - apiVersion: v2
+    appVersion: 1.261209.1159
+    created: "2026-12-23T17:17:47.070987105Z"
+    description: Generic Chart
+    digest: 051f1ca2b04b5c3b6aa3dbd934500f32f1c4b1fd1df45c186a1fa19c1d649894
+    name: projectsserviceapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/projectsserviceapi-1.261209.1159.tgz
+    version: 1.261209.1159
+  - apiVersion: v2
     appVersion: 1.261022.1334
     created: "2026-12-03T09:21:26.230819435Z"
     description: Generic Chart
@@ -7903,4 +7913,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:15:37.593257886Z"
+generated: "2026-12-23T17:17:47.069775975Z"
