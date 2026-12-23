@@ -662,6 +662,16 @@ entries:
     version: 1.261102.1137
   dsconnector:
   - apiVersion: v2
+    appVersion: 1.261220.1100
+    created: "2026-12-23T18:31:12.559286118Z"
+    description: Generic Chart
+    digest: 0023954e3ee4c9c35771c262dd338937dc1b7d130af133143b146cdc62231ebe
+    name: dsconnector
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/dsconnector-1.261220.1100.tgz
+    version: 1.261220.1100
+  - apiVersion: v2
     appVersion: 1.261112.1713
     created: "2026-12-03T09:21:25.844932815Z"
     description: Generic Chart
@@ -8163,4 +8173,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:30:56.27638971Z"
+generated: "2026-12-23T18:31:12.558492456Z"
