@@ -1107,6 +1107,16 @@ entries:
     version: 1.261028.1337
   licenseharvester:
   - apiVersion: v2
+    appVersion: 1.261218.1040
+    created: "2026-12-23T17:24:44.776130111Z"
+    description: Generic Chart
+    digest: 9d77303bd7bd8507dd0979dd7e4bd54034398ccd0df443af7006573b1859680a
+    name: licenseharvester
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licenseharvester-1.261218.1040.tgz
+    version: 1.261218.1040
+  - apiVersion: v2
     appVersion: 1.261208.1517
     created: "2026-12-17T18:29:15.597936232Z"
     description: Generic Chart
@@ -7943,4 +7953,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:22:22.435380028Z"
+generated: "2026-12-23T17:24:44.775288377Z"
