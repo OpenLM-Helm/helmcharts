@@ -590,6 +590,16 @@ entries:
     version: 1.261022.1319
   donglemonitoring:
   - apiVersion: v2
+    appVersion: 1.261218.1040
+    created: "2026-12-23T17:24:56.016547519Z"
+    description: Generic Chart
+    digest: 16ee549ffb167890ce16920235944047ff34c1bd1ef4026347cb045043f6624c
+    name: donglemonitoring
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/donglemonitoring-1.261218.1040.tgz
+    version: 1.261218.1040
+  - apiVersion: v2
     appVersion: 1.261207.1209
     created: "2026-12-17T14:11:03.821055667Z"
     description: Generic Chart
@@ -7953,4 +7963,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:24:44.775288377Z"
+generated: "2026-12-23T17:24:56.015778392Z"
