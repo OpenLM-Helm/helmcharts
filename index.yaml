@@ -8021,6 +8021,16 @@ entries:
     version: 1.260528.0944
   usersandgroupsservice:
   - apiVersion: v2
+    appVersion: 1.261210.0230
+    created: "2026-12-23T18:06:09.904967201Z"
+    description: Generic Chart
+    digest: e689bd6c241adaacdcacaa5345c028f3da0899e78e1cc1af2a44711ce692216e
+    name: usersandgroupsservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/usersandgroupsservice-1.261210.0230.tgz
+    version: 1.261210.0230
+  - apiVersion: v2
     appVersion: 1.261027.0857
     created: "2026-12-03T09:21:26.276181965Z"
     description: Generic Chart
@@ -8083,4 +8093,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:05:39.113254534Z"
+generated: "2026-12-23T18:06:09.904136636Z"
