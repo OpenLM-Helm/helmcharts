@@ -7678,6 +7678,16 @@ entries:
     version: 1.260904.0909
   sessioncreator:
   - apiVersion: v2
+    appVersion: 1.261223.1009
+    created: "2026-12-23T18:23:21.040546743Z"
+    description: Generic Chart
+    digest: bfd92014b7a50b413613b7ad256bfce7921d265a4c2c038e15bbb781a81d1227
+    name: sessioncreator
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/sessioncreator-1.261223.1009.tgz
+    version: 1.261223.1009
+  - apiVersion: v2
     appVersion: 1.261207.1209
     created: "2026-12-17T19:03:20.793523357Z"
     description: Generic Chart
@@ -8113,4 +8123,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T18:14:29.61137677Z"
+generated: "2026-12-23T18:23:21.039753773Z"
