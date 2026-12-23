@@ -7344,6 +7344,16 @@ entries:
     version: 1.261108.1309
   servicenowalertintegration:
   - apiVersion: v2
+    appVersion: 1.261210.1349
+    created: "2026-12-23T17:15:37.594073639Z"
+    description: Generic Chart
+    digest: 4de4447598d38216d8f9add3163993b79e18c6fe9cbb04b7552cfbdcde87560c
+    name: servicenowalertintegration
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/servicenowalertintegration-1.261210.1349.tgz
+    version: 1.261210.1349
+  - apiVersion: v2
     appVersion: 1.261102.0551
     created: "2026-12-03T09:21:26.244472925Z"
     description: Generic Chart
@@ -7893,4 +7903,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-23T17:15:16.814860508Z"
+generated: "2026-12-23T17:15:37.593257886Z"
