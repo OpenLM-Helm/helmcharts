@@ -347,6 +347,16 @@ entries:
     version: 1.261028.0710
   brokerhubconnector:
   - apiVersion: v2
+    appVersion: 1.261222.1859
+    created: "2026-12-24T11:56:33.204662719Z"
+    description: Generic Chart
+    digest: 943b469de39f9a1335c104657aedfad3377f64209560bf7c97d9a125f46e01c9
+    name: brokerhubconnector
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/brokerhubconnector-1.261222.1859.tgz
+    version: 1.261222.1859
+  - apiVersion: v2
     appVersion: 1.261022.1312
     created: "2026-12-03T09:21:25.831535791Z"
     description: Generic Chart
@@ -8273,4 +8283,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T11:56:06.465600729Z"
+generated: "2026-12-24T11:56:33.20389977Z"
