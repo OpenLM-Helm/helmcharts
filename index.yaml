@@ -7703,6 +7703,16 @@ entries:
     version: 1.261120.1028
   server:
   - apiVersion: v2
+    appVersion: 1.261221.1723
+    created: "2026-12-24T12:29:19.981435987Z"
+    description: Generic Chart
+    digest: f4e415ac0ffb0d9bc17515e2b4f23b78b038fab917a9042ee5ec3586949be994
+    name: server
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/server-1.261221.1723.tgz
+    version: 1.261221.1723
+  - apiVersion: v2
     appVersion: 1.261129.1014
     created: "2026-12-17T14:25:05.340449934Z"
     description: Generic Chart
@@ -8373,4 +8383,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:19:07.005435447Z"
+generated: "2026-12-24T12:29:19.980591084Z"
