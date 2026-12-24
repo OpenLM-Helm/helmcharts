@@ -1054,6 +1054,16 @@ entries:
     version: 1.261022.1315
   identityui:
   - apiVersion: v2
+    appVersion: 1.261126.0824
+    created: "2026-12-24T12:35:32.234984505Z"
+    description: Generic Chart
+    digest: 74aeb6d70937d142b35a53c30f977e314dc10862d8e862e98942a00269a80286
+    name: identityui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/identityui-1.261126.0824.tgz
+    version: 1.261126.0824
+  - apiVersion: v2
     appVersion: 1.261009.0812
     created: "2026-12-03T09:21:25.854730565Z"
     description: Generic Chart
@@ -8393,4 +8403,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:30:58.339345639Z"
+generated: "2026-12-24T12:35:32.234115951Z"
