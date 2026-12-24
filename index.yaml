@@ -7930,6 +7930,16 @@ entries:
     version: 1.261110.0901
   softwareassetmanagementui:
   - apiVersion: v2
+    appVersion: 1.261223.0627
+    created: "2026-12-24T12:07:01.499310076Z"
+    description: Generic Chart
+    digest: 1d5575ebfc46ecd48add4cd5da18f3130343c4a96169d5d3d9ceae2d47c01a72
+    name: softwareassetmanagementui
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/softwareassetmanagementui-1.261223.0627.tgz
+    version: 1.261223.0627
+  - apiVersion: v2
     appVersion: 1.261217.1053
     created: "2026-12-17T14:27:00.984957003Z"
     description: Generic Chart
@@ -8343,4 +8353,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:06:16.766172766Z"
+generated: "2026-12-24T12:07:01.498507076Z"
