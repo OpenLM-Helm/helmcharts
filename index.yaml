@@ -106,6 +106,16 @@ entries:
     version: 1.261102.1139
   alertsservice:
   - apiVersion: v2
+    appVersion: 1.261218.0938
+    created: "2026-12-24T11:46:22.718826246Z"
+    description: Generic Chart
+    digest: 1d008f991e5bd482ec3513065d2896a4e91e43b7818ab28249cdb8a4e8458e94
+    name: alertsservice
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/alertsservice-1.261218.0938.tgz
+    version: 1.261218.0938
+  - apiVersion: v2
     appVersion: 1.261215.1316
     created: "2026-12-17T18:25:59.992092952Z"
     description: Generic Chart
@@ -8223,4 +8233,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T07:31:01.938994161Z"
+generated: "2026-12-24T11:46:22.717455319Z"
