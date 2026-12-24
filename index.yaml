@@ -7128,6 +7128,16 @@ entries:
     version: 1.260114.0851
   operationalapi:
   - apiVersion: v2
+    appVersion: 1.261223.0849
+    created: "2026-12-24T12:03:21.797555672Z"
+    description: Generic Chart
+    digest: fea1dc8fc0c25fd149fbcb58d183d732b1b3f376b0de1f041d8759870d2be565
+    name: operationalapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/operationalapi-1.261223.0849.tgz
+    version: 1.261223.0849
+  - apiVersion: v2
     appVersion: 1.261216.1031
     created: "2026-12-17T14:18:56.440915152Z"
     description: Generic Chart
@@ -8303,4 +8313,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:00:52.926774817Z"
+generated: "2026-12-24T12:03:21.796698101Z"
