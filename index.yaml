@@ -23,6 +23,16 @@ entries:
     - https://openlm-helm.github.io/helmcharts/versions/agentactivitymanager-1.261221.1350.tgz
     version: 1.261221.1350
   - apiVersion: v2
+    appVersion: 1.261218.0938
+    created: "2026-12-24T11:50:02.28445428Z"
+    description: Generic Chart
+    digest: cc1bdc33e156c3332231d9f920c56f5ead0929872df721d8596e8c6aa52ab320
+    name: agentactivitymanager
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/agentactivitymanager-1.261218.0938.tgz
+    version: 1.261218.0938
+  - apiVersion: v2
     appVersion: 1.261207.1210
     created: "2026-12-17T18:14:17.130450006Z"
     description: Generic Chart
@@ -8243,4 +8253,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T11:48:42.978565588Z"
+generated: "2026-12-24T11:50:02.283526382Z"
