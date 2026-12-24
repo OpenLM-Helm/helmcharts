@@ -8094,6 +8094,16 @@ entries:
     version: 1.260819.1220
   sparkpgdb:
   - apiVersion: v2
+    appVersion: 1.261130.0727
+    created: "2026-12-24T12:50:51.773087629Z"
+    description: Generic Chart
+    digest: 9c0ed2527e32aea4660442e7aa94ae36daa0f238a31510138e7c00dba25409ca
+    name: sparkpgdb
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/sparkpgdb-1.261130.0727.tgz
+    version: 1.261130.0727
+  - apiVersion: v2
     appVersion: 1.260902.0959
     created: "2026-12-03T09:21:26.25303154Z"
     description: Generic Chart
@@ -8413,4 +8423,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:46:15.22905867Z"
+generated: "2026-12-24T12:50:51.772202014Z"
