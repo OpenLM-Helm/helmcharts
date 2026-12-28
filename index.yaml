@@ -1263,6 +1263,16 @@ entries:
     version: 1.261104.0904
   licenseconcurency:
   - apiVersion: v2
+    appVersion: 1.261202.1400
+    created: "2026-12-28T12:16:53.536319141Z"
+    description: Generic Chart
+    digest: 56dba0ad8bf7a5cd36f16be7819ee224bffc4aa6dc10698648ec268f1b9bf2ec
+    name: licenseconcurency
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/licenseconcurency-1.261202.1400.tgz
+    version: 1.261202.1400
+  - apiVersion: v2
     appVersion: 1.261118.0911
     created: "2026-12-03T09:21:25.861424092Z"
     description: Generic Chart
@@ -8473,4 +8483,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-28T12:15:03.204883958Z"
+generated: "2026-12-28T12:16:53.535283968Z"
