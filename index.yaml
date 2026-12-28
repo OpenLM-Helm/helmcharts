@@ -1128,13 +1128,13 @@ entries:
   kafkainitpod:
   - apiVersion: v2
     appVersion: 1.261118.1431
-    created: "2026-12-03T09:21:25.856155126Z"
+    created: "2026-12-28T13:19:37.394377378Z"
     description: Generic Chart
-    digest: 35d79d9dab1eb494e8c8b32cd3564ab761f10628bc01ac4fa109ad7f5936efcc
+    digest: 14cfb3396384ea7edb38b1985b71bd6f63187bde45ecab912a6213cb913a428b
     name: kafkainitpod
     type: application
     urls:
-    - https://openlm-helm.github.io/helmcharts/kafkainitpod.tgz
+    - https://openlm-helm.github.io/helmcharts/versions/kafkainitpod-1.261118.1431.tgz
     version: 1.261118.1431
   - apiVersion: v2
     appVersion: 1.261104.1208
@@ -8483,4 +8483,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-28T12:16:53.535283968Z"
+generated: "2026-12-28T13:19:37.393621703Z"
