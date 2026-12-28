@@ -7410,6 +7410,16 @@ entries:
     version: 1.260526.0903
   reportingdataapi:
   - apiVersion: v2
+    appVersion: 1.261224.1518
+    created: "2026-12-28T08:20:21.78183495Z"
+    description: Generic Chart
+    digest: 944be05bc33778b7fda988084634a226f7a628d909d583c50ccb3c4ad7be4066
+    name: reportingdataapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/reportingdataapi-1.261224.1518.tgz
+    version: 1.261224.1518
+  - apiVersion: v2
     appVersion: 1.261223.1013
     created: "2026-12-24T11:58:55.611114179Z"
     description: Generic Chart
@@ -8423,4 +8433,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-24T12:50:51.772202014Z"
+generated: "2026-12-28T08:20:21.780982317Z"
