@@ -158,6 +158,16 @@ entries:
     version: 1.261102.1138
   alldbupgradeapi:
   - apiVersion: v2
+    appVersion: 1.261222.1206
+    created: "2026-12-28T08:27:39.168562627Z"
+    description: Generic Chart
+    digest: 2fd4328857b347ce31f1d7e8fe70752db29fa7ffc8b78fa08f71834b1d6128f0
+    name: alldbupgradeapi
+    type: application
+    urls:
+    - https://openlm-helm.github.io/helmcharts/versions/alldbupgradeapi-1.261222.1206.tgz
+    version: 1.261222.1206
+  - apiVersion: v2
     appVersion: 1.261129.1015
     created: "2026-12-17T14:04:15.936330629Z"
     description: Generic Chart
@@ -8453,4 +8463,4 @@ entries:
     urls:
     - https://openlm-helm.github.io/helmcharts/versions/vlmui-1.261007.1442.tgz
     version: 1.261007.1442
-generated: "2026-12-28T08:22:57.530544774Z"
+generated: "2026-12-28T08:27:39.167773978Z"
